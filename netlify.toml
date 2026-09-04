@@ -1,3 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Maintenance ON/OFF:
+# Netlify → Site configuration → Environment variables
+# Add: MAINTENANCE_MODE = true   → "We'll be right back"
+# Set: MAINTENANCE_MODE = false  → normal site
+# Then: Deploys → Trigger deploy
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
