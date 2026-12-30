@@ -2,19 +2,21 @@ import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import Header from "./Header";
 import {
-  aboutImage,
   contact,
+  documents,
   filters,
-  heroImages,
+  markets,
   products,
   quoteCategories,
   reasons,
+  steps,
+  verticals,
 } from "./data";
 
 const legacySections = {
   "about-us": "about",
   products: "products",
-  vision: "why-us",
+  vision: "about",
   "contact-us": "contact",
 };
 
@@ -27,9 +29,8 @@ const emptyForm = {
 };
 
 const fieldClass =
-  "w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-sky-500 focus:ring-2 focus:ring-sky-200 outline-none text-sm";
-const labelClass = "block text-xs font-bold uppercase text-slate-500 mb-1";
-
+  "w-full rounded-xl border border-line bg-white px-4 py-3 text-sm text-ink outline-none focus:border-navy focus:ring-2 focus:ring-navy/10";
+const labelClass = "mb-1.5 block text-xs font-bold uppercase tracking-[0.14em] text-mist";
 
 export default function Site() {
   const { pathname } = useLocation();
@@ -64,96 +65,110 @@ export default function Site() {
     <>
       <Header />
       <main>
-        <section id="home" className="hero-mesh text-white relative overflow-hidden py-20 lg:py-28">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div className="grid lg:grid-cols-12 gap-12 items-center">
-              <div className="lg:col-span-7 space-y-6">
-                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-amber-300 text-xs font-bold uppercase tracking-wider">
-                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-                  Unified We Succeed • Global Ingredient Sourcing
+        <section id="home" className="hero-light text-ink">
+          <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:py-20">
+            <div className="lg:col-span-6">
+              <p className="inline-flex rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.18em] text-sky-700 shadow-sm">
+                Delhi · International indenting
+              </p>
+              <h1 className="mt-5 text-4xl font-extrabold leading-[1.08] sm:text-5xl lg:text-[3.3rem]">
+                Ingredient supply for manufacturers who need the grade, the documents, and the shipment.
+              </h1>
+              <p className="mt-6 max-w-xl text-base leading-7 text-mist">
+                Medhanya Enterprises indents and trades bulk drugs, APIs, pharmaceutical excipients, food additives, and sweeteners for buyers in India and overseas markets.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href="#products" className="rounded-full bg-gradient-to-r from-amber-300 to-orange-400 px-5 py-3 text-sm font-bold text-ink">
+                  View product range
+                </a>
+                <a
+                  href={contact.whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-full border border-sky-200 bg-white px-5 py-3 text-sm font-bold text-navy"
+                >
+                  WhatsApp {contact.phone}
+                </a>
+              </div>
+              <div className="mt-10 grid grid-cols-3 gap-4 border-t border-sky-100 pt-6">
+                <div>
+                  <p className="text-2xl font-extrabold text-amber-600">8</p>
+                  <p className="mt-1 text-xs leading-5 text-mist">Product categories</p>
                 </div>
-                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12]">
-                  Connecting Global Manufacturers with{" "}
-                  <span className="bg-gradient-to-r from-sky-300 via-emerald-300 to-amber-300 bg-clip-text text-transparent">
-                    High-Purity Ingredients
-                  </span>
-                </h1>
-                <p className="text-lg text-slate-200 max-w-2xl leading-relaxed">
-                  Medhanya Enterprises specializes in international indenting and supply of{" "}
-                  <strong className="text-white">
-                    Food Additives, High-Intensity Sweeteners, Pharmaceutical Excipients, Bulk Drugs & Specialty Chemicals
-                  </strong>{" "}
-                  with audited quality and competitive CIF/FOB pricing.
-                </p>
-                <div className="flex flex-wrap gap-4 pt-2">
-                  <a href="#products" className="px-7 py-3.5 rounded-full font-bold text-slate-950 bg-gradient-to-r from-amber-300 via-amber-400 to-orange-400 hover:brightness-105 shadow-xl shadow-amber-500/20 transition">
-                    Explore Product Range
-                  </a>
-                  <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="px-7 py-3.5 rounded-full font-bold text-white bg-white/10 hover:bg-white/20 border border-white/25 backdrop-blur-md transition">
-                    WhatsApp Us: {contact.phone}
-                  </a>
+                <div>
+                  <p className="text-2xl font-extrabold text-sky-600">FOB / CIF</p>
+                  <p className="mt-1 text-xs leading-5 text-mist">Quote terms</p>
                 </div>
-                <div className="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-xl">
-                  <div>
-                    <p className="text-2xl sm:text-3xl font-extrabold text-amber-300">100%</p>
-                    <p className="text-xs text-slate-300 mt-0.5">Audited GMP / ISO Sources</p>
-                  </div>
-                  <div>
-                    <p className="text-2xl sm:text-3xl font-extrabold text-sky-300">4 Core</p>
-                    <p className="text-xs text-slate-300 mt-0.5">Industrial Verticals</p>
-                  </div>
-                  <div>
-                    <p className="text-2xl sm:text-3xl font-extrabold text-emerald-300">Global</p>
-                    <p className="text-xs text-slate-300 mt-0.5">Door-to-Port Logistics</p>
-                  </div>
+                <div>
+                  <p className="text-2xl font-extrabold text-emerald-600">COA</p>
+                  <p className="mt-1 text-xs leading-5 text-mist">With specifications</p>
                 </div>
               </div>
+            </div>
 
-              <div className="lg:col-span-5">
-                <div className="grid grid-cols-2 gap-4">
-                  <div className="space-y-4">
-                    {heroImages.slice(0, 2).map((image) => (
-                      <div key={image.alt} className={`rounded-3xl overflow-hidden shadow-2xl border-2 border-white/20 card-zoom ${image.className}`}>
-                        <img src={image.src} alt={image.alt} className="w-full h-full object-cover" />
-                      </div>
-                    ))}
-                  </div>
-                  <div className="space-y-4 pt-8">
-                    {heroImages.slice(2).map((image) => (
-                      <div key={image.alt} className={`rounded-3xl overflow-hidden shadow-2xl border-2 border-white/20 card-zoom ${image.className}`}>
-                        <img src={image.src} alt={image.alt} className="w-full h-full object-cover" />
-                      </div>
-                    ))}
-                  </div>
-                </div>
+            <div className="lg:col-span-6">
+              <div className="overflow-hidden rounded-[1.6rem]">
+                <img
+                  src="/images/hero-port.jpg"
+                  alt="Container port representing international ingredient shipments"
+                  className="h-[280px] w-full object-cover sm:h-[420px]"
+                />
+              </div>
+              <div className="mt-4 grid grid-cols-2 gap-4">
+                <img src="/images/lab-scientist.jpg" alt="Laboratory scientist preparing a sample" className="h-36 w-full rounded-2xl object-cover sm:h-44" />
+                <img src="/images/warehouse.jpg" alt="Warehouse aisle with packaged goods" className="h-36 w-full rounded-2xl object-cover sm:h-44" />
               </div>
             </div>
           </div>
         </section>
 
-        <section id="products" className="colorful-section-bg py-20 lg:py-24">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center max-w-3xl mx-auto mb-12">
-              <span className="px-4 py-1.5 rounded-full bg-indigo-100 text-indigo-700 text-xs font-extrabold uppercase tracking-wider">
-                Curated Global Portfolio
-              </span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-4">
-                Ingredients & Raw Materials We Supply
-              </h2>
-              <p className="text-slate-600 mt-3 text-base sm:text-lg">
-                Sourced directly from top-tier audited manufacturers with complete regulatory documentation (COA, MSDS, Kosher, Halal, USP/BP/FCC).
-              </p>
-              <div className="flex flex-wrap justify-center gap-2.5 mt-8">
+        <section className="border-y border-sky-100 bg-white">
+          <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-8 gap-y-3 px-4 py-5 text-sm font-semibold text-navy sm:px-6">
+            <span className="text-xs uppercase tracking-[0.18em] text-mist">Documents on request</span>
+            {documents.map((item) => (
+              <span key={item} className="rounded-full bg-sky-50 px-3 py-1 text-sky-800">{item}</span>
+            ))}
+          </div>
+        </section>
+
+        <section className="section-tint py-16 sm:py-20">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <div className="max-w-2xl">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-sky-700">What we supply</p>
+              <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl">Eight product categories, one sourcing desk.</h2>
+            </div>
+            <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {verticals.map((item) => (
+                <article key={item.title} className={`rounded-2xl border p-6 shadow-card ${item.tone}`}>
+                  <h3 className="text-lg font-extrabold">{item.title}</h3>
+                  <p className="mt-2 text-sm leading-6 text-slate-600">{item.text}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="products" className="bg-white py-16 sm:py-20">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+              <div className="max-w-2xl">
+                <p className="text-xs font-bold uppercase tracking-[0.2em] text-sky-700">Product portfolio</p>
+                <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl">Our product list</h2>
+                <p className="mt-3 text-sm leading-6 text-mist">
+                  Filter a category to see the full item list, then send the grade and quantity you need.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-2">
                 {filters.map(({ id, label }) => (
                   <button
                     key={id}
                     type="button"
                     aria-pressed={filter === id}
                     onClick={() => setFilter(id)}
-                    className={`px-5 py-2.5 rounded-full text-sm font-bold transition ${
+                    className={`rounded-full px-4 py-2 text-sm font-bold ${
                       filter === id
-                        ? "bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-md"
-                        : "bg-white text-slate-700 hover:bg-amber-50 border border-slate-200"
+                        ? "bg-gradient-to-r from-blue-600 to-indigo-600 text-white"
+                        : "border border-slate-200 bg-white text-slate-700 hover:border-sky-300"
                     }`}
                   >
                     {label}
@@ -162,36 +177,29 @@ export default function Site() {
               </div>
             </div>
 
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="mt-10 grid gap-6 md:grid-cols-2">
               {visible.map((product) => (
-                <article key={product.title} className={`glass-card rounded-3xl overflow-hidden shadow-xl border-t-4 ${product.border} flex flex-col card-zoom`}>
-                  <div className="h-56 overflow-hidden relative">
-                    <img src={product.image} alt={product.alt} className="w-full h-full object-cover" />
-                    <span className={`absolute top-4 left-4 px-3.5 py-1 rounded-full text-xs font-extrabold text-white shadow ${product.badgeClass}`}>
+                <article key={product.title} className={`overflow-hidden rounded-3xl border border-slate-100 border-t-4 bg-white shadow-card ${product.accent}`}>
+                  <div className="relative">
+                    <img src={product.image} alt={product.alt} className="h-52 w-full object-cover" />
+                    <span className={`absolute left-4 top-4 rounded-full px-3 py-1 text-xs font-extrabold text-white ${product.badgeClass}`}>
                       {product.badge}
                     </span>
                   </div>
-                  <div className="p-7 flex-1 flex flex-col justify-between">
-                    <div>
-                      <h3 className="text-xl font-extrabold text-slate-900">{product.title}</h3>
-                      <p className="text-sm text-slate-600 mt-2 leading-relaxed">{product.text}</p>
-                      <ul className="mt-4 space-y-1.5 text-sm font-medium text-slate-700">
-                        {product.points.map((parts) => (
-                          <li key={parts.join("")}>
-                            •{" "}
-                            {parts.map((part, index) =>
-                              index % 2 === 0 ? <strong key={part}>{part}</strong> : part
-                            )}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
+                  <div className="p-6">
+                    <h3 className="text-xl font-extrabold">{product.title}</h3>
+                    <p className="mt-2 text-sm leading-6 text-mist">{product.text}</p>
+                    <ul className="mt-4 grid gap-1.5 text-sm text-slate-700 sm:grid-cols-2">
+                      {product.points.map((point) => (
+                        <li key={point}>• {point}</li>
+                      ))}
+                    </ul>
                     <button
                       type="button"
                       onClick={() => requestQuote(product.quoteCategory)}
-                      className={`mt-6 inline-flex items-center justify-center w-full py-2.5 rounded-xl font-bold transition ${product.button}`}
+                      className={`mt-5 w-full rounded-xl py-2.5 text-sm font-bold ${product.buttonClass}`}
                     >
-                      {product.cta}
+                      Request specs and price
                     </button>
                   </div>
                 </article>
@@ -200,122 +208,158 @@ export default function Site() {
           </div>
         </section>
 
-        <section id="about" className="py-20 bg-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid lg:grid-cols-12 gap-12 items-center">
-              <div className="lg:col-span-5">
-                <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-sky-100">
-                  <img src={aboutImage} alt="Quality Assurance and Global Sourcing" className="w-full h-[430px] object-cover" />
-                  <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-950/90 via-slate-950/60 to-transparent p-6 text-white">
-                    <p className="text-xs font-bold uppercase tracking-wider text-amber-300">Our Core Philosophy</p>
-                    <p className="text-lg font-bold mt-1">Ethical Business, Transparent Documentation & On-Time Global Delivery</p>
-                  </div>
+        <section id="process" className="section-tint py-16 sm:py-20">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-sky-700">How an inquiry moves</p>
+            <h2 className="mt-3 max-w-2xl text-3xl font-extrabold sm:text-4xl">From specification to shipment, without a vague handoff.</h2>
+            <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+              {steps.map(([number, title, text], index) => (
+                <article
+                  key={number}
+                  className={`rounded-2xl border bg-white p-5 shadow-card ${
+                    ["border-sky-100", "border-amber-100", "border-emerald-100", "border-indigo-100"][index]
+                  }`}
+                >
+                  <p className={`text-2xl font-extrabold ${["text-sky-600", "text-amber-600", "text-emerald-600", "text-indigo-600"][index]}`}>{number}</p>
+                  <h3 className="mt-4 text-base font-extrabold">{title}</h3>
+                  <p className="mt-2 text-sm leading-6 text-mist">{text}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="about" className="bg-white py-16 sm:py-20">
+          <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
+            <div className="lg:col-span-5">
+              <img
+                src="/images/lab-flask.jpg"
+                alt="Laboratory testing of an ingredient sample"
+                className="h-[420px] w-full rounded-[1.6rem] object-cover"
+              />
+            </div>
+            <div className="lg:col-span-7">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-emerald-700">About Medhanya</p>
+              <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl">A trading company built around quality, timing, and fair dealing.</h2>
+              <p className="mt-5 text-base leading-7 text-mist">
+                Medhanya Enterprises is an indenting and trading company for bulk drugs, chemicals, excipients, food additives, sweeteners, and APIs. The work is to connect manufacturers with suitable supply, keep the commercial terms clear, and stay responsible for safety, health, environment, and ethics.
+              </p>
+              <div className="mt-6 grid gap-4 sm:grid-cols-3">
+                <div className="rounded-2xl bg-sky-50 p-4">
+                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-sky-700">Vision</p>
+                  <p className="mt-2 text-sm leading-6">A positive impact on customers and the team.</p>
+                </div>
+                <div className="rounded-2xl bg-amber-50 p-4">
+                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-amber-700">Mission</p>
+                  <p className="mt-2 text-sm leading-6">Help every customer leave with a dependable experience.</p>
+                </div>
+                <div className="rounded-2xl bg-emerald-50 p-4">
+                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-emerald-700">Goal</p>
+                  <p className="mt-2 text-sm leading-6">Be open, honest, and fair in every transaction.</p>
                 </div>
               </div>
-
-              <div className="lg:col-span-7 space-y-6" id="why-us">
-                <span className="px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase tracking-wider">
-                  About Medhanya Enterprises
-                </span>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900">
-                  Value Creation Through Trusted Global Partnerships
-                </h2>
-                <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
-                  <strong>Medhanya Enterprises</strong> is an international trading and indenting company specializing in quality Bulk Drugs, Specialty Chemicals, Pharmaceutical Excipients, Food Additives, and Sweeteners. Backed by an enthusiastic, technically skilled team, we bridge global manufacturers with audited, cost-competitive supply sources.
-                </p>
-                <div className="grid sm:grid-cols-2 gap-5 pt-2">
-                  {reasons.map(([title, text, tone]) => (
-                    <div key={title} className={`p-5 rounded-2xl bg-gradient-to-br border ${tone}`}>
-                      <h4 className="font-extrabold text-base">{title}</h4>
-                      <p className="text-sm text-slate-600 mt-1.5">{text}</p>
-                    </div>
-                  ))}
-                </div>
+              <div className="mt-6 grid gap-4 sm:grid-cols-2">
+                {reasons.map(([title, text]) => (
+                  <article key={title}>
+                    <h3 className="font-extrabold">{title}</h3>
+                    <p className="mt-1 text-sm leading-6 text-mist">{text}</p>
+                  </article>
+                ))}
               </div>
             </div>
           </div>
         </section>
 
-        <section id="quote" className="py-20 bg-gradient-to-br from-indigo-900 via-blue-900 to-teal-800 text-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid lg:grid-cols-12 gap-12 items-center">
-              <div className="lg:col-span-5 space-y-6" id="contact">
-                <span className="px-4 py-1.5 rounded-full bg-white/15 text-amber-300 text-xs font-extrabold uppercase tracking-wider">
-                  Get In Touch
-                </span>
-                <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight">Ready to Source Your Next Shipment?</h2>
-                <p className="text-sky-100 text-base leading-relaxed">
-                  Share your product requirements, target grade (USP/BP/FCC), and destination port. Our team will respond within 24 hours with specifications and our best quote.
-                </p>
-                <div className="space-y-4 pt-2 text-sm">
-                  <div className="p-4 rounded-2xl bg-white/10 border border-white/15">
-                    <span className="block text-xs uppercase tracking-wider text-amber-300 font-bold">Website</span>
-                    <a href={contact.website} className="text-lg font-bold hover:underline">{contact.websiteLabel}</a>
-                  </div>
-                  <div className="p-4 rounded-2xl bg-white/10 border border-white/15">
-                    <span className="block text-xs uppercase tracking-wider text-sky-300 font-bold">Email Us</span>
-                    <a href={`mailto:${contact.email}`} className="text-lg font-bold hover:underline break-all">{contact.email}</a>
-                  </div>
-                  <div className="p-4 rounded-2xl bg-white/10 border border-white/15">
-                    <span className="block text-xs uppercase tracking-wider text-emerald-300 font-bold">Mobile / WhatsApp</span>
-                    <a href={contact.phoneHref} className="text-lg font-bold hover:underline">{contact.phone}</a>
-                  </div>
-                </div>
-              </div>
-
-              <div className="lg:col-span-7">
-                <form onSubmit={sendInquiry} className="bg-white text-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl space-y-5">
-                  <h3 className="text-2xl font-extrabold text-slate-900">Quick Quote & Sample Request</h3>
-                  <div className="grid sm:grid-cols-2 gap-4">
-                    <div>
-                      <label htmlFor="buyerName" className={labelClass}>Your Name *</label>
-                      <input id="buyerName" name="name" required value={form.name} onChange={update} placeholder="e.g. Alexey Ivanov" className={fieldClass} />
-                    </div>
-                    <div>
-                      <label htmlFor="buyerCompany" className={labelClass}>Company Name *</label>
-                      <input id="buyerCompany" name="company" required value={form.company} onChange={update} placeholder="e.g. Global Foods Ltd." className={fieldClass} />
-                    </div>
-                  </div>
-                  <div className="grid sm:grid-cols-2 gap-4">
-                    <div>
-                      <label htmlFor="buyerEmail" className={labelClass}>Business Email *</label>
-                      <input id="buyerEmail" name="email" type="email" required value={form.email} onChange={update} placeholder="name@company.com" className={fieldClass} />
-                    </div>
-                    <div>
-                      <label htmlFor="buyerCategory" className={labelClass}>Product Category</label>
-                      <select id="buyerCategory" name="category" value={form.category} onChange={update} className={`${fieldClass} bg-white`}>
-                        {quoteCategories.map((category) => (
-                          <option key={category}>{category}</option>
-                        ))}
-                      </select>
-                    </div>
-                  </div>
-                  <div>
-                    <label htmlFor="buyerMessage" className={labelClass}>Required Products, Quantity & Destination Port *</label>
-                    <textarea id="buyerMessage" name="message" rows={3} required value={form.message} onChange={update} placeholder="e.g. 5 MT Sucralose FCC, 10 MT Citric Acid Monohydrate CIF St. Petersburg..." className={fieldClass} />
-                  </div>
-                  <button type="submit" className="w-full py-4 rounded-xl font-extrabold text-white bg-gradient-to-r from-blue-600 via-sky-500 to-emerald-500 hover:brightness-105 shadow-lg shadow-sky-500/30 transition text-base">
-                    Send Inquiry via Email
-                  </button>
-                </form>
+        <section className="section-tint py-14">
+          <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-2">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-sky-700">Markets</p>
+              <h2 className="mt-3 text-3xl font-extrabold">Supply conversations across India and export markets.</h2>
+              <div className="mt-6 flex flex-wrap gap-2">
+                {markets.map((market) => (
+                  <span key={market} className="rounded-full border border-sky-100 bg-white px-4 py-2 text-sm font-bold text-navy">
+                    {market}
+                  </span>
+                ))}
               </div>
             </div>
+            <img src="/images/containers.jpg" alt="Stacked shipping containers at a freight yard" className="h-64 w-full rounded-[1.6rem] object-cover" />
+          </div>
+        </section>
+
+        <section id="quote" className="bg-gradient-to-br from-sky-50 via-white to-amber-50 py-16 sm:py-20">
+          <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-12">
+            <div id="contact" className="lg:col-span-5">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-sky-700">Contact</p>
+              <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl">Send the product, grade, quantity, and port.</h2>
+              <p className="mt-4 text-sm leading-6 text-mist">
+                The inquiry opens an email with your details filled in. You can also call or write directly.
+              </p>
+              <div className="mt-8 space-y-4 text-sm">
+                <p className="rounded-2xl border border-sky-100 bg-white p-4">
+                  <span className="block text-xs font-bold uppercase tracking-[0.16em] text-sky-700">Mobile / WhatsApp</span>
+                  <a href={contact.phoneHref} className="text-lg font-bold">{contact.phone}</a>
+                </p>
+                <p className="rounded-2xl border border-amber-100 bg-white p-4">
+                  <span className="block text-xs font-bold uppercase tracking-[0.16em] text-amber-700">Office</span>
+                  <a href={contact.officePhoneHref} className="font-bold">{contact.officePhone}</a>
+                </p>
+                <p className="rounded-2xl border border-emerald-100 bg-white p-4">
+                  <span className="block text-xs font-bold uppercase tracking-[0.16em] text-emerald-700">Email</span>
+                  <a href={`mailto:${contact.email}`} className="font-bold">{contact.email}</a>
+                  <br />
+                  <a href={`mailto:${contact.officeEmail}`} className="font-bold">{contact.officeEmail}</a>
+                </p>
+                <p className="rounded-2xl border border-indigo-100 bg-white p-4">
+                  <span className="block text-xs font-bold uppercase tracking-[0.16em] text-indigo-700">Office address</span>
+                  <span className="font-semibold leading-6">{contact.address}</span>
+                </p>
+              </div>
+            </div>
+
+            <form id="quote-form" onSubmit={sendInquiry} className="rounded-[1.6rem] border border-sky-100 bg-white p-6 text-ink shadow-card sm:p-8 lg:col-span-7">
+              <h3 className="text-2xl font-extrabold">Quote and sample request</h3>
+              <div className="mt-6 grid gap-4 sm:grid-cols-2">
+                <div>
+                  <label htmlFor="buyerName" className={labelClass}>Your name</label>
+                  <input id="buyerName" name="name" required value={form.name} onChange={update} className={fieldClass} />
+                </div>
+                <div>
+                  <label htmlFor="buyerCompany" className={labelClass}>Company</label>
+                  <input id="buyerCompany" name="company" required value={form.company} onChange={update} className={fieldClass} />
+                </div>
+                <div>
+                  <label htmlFor="buyerEmail" className={labelClass}>Business email</label>
+                  <input id="buyerEmail" name="email" type="email" required value={form.email} onChange={update} className={fieldClass} />
+                </div>
+                <div>
+                  <label htmlFor="buyerCategory" className={labelClass}>Category</label>
+                  <select id="buyerCategory" name="category" value={form.category} onChange={update} className={fieldClass}>
+                    {quoteCategories.map((category) => (
+                      <option key={category}>{category}</option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+              <div className="mt-4">
+                <label htmlFor="buyerMessage" className={labelClass}>Product, quantity, grade, and destination</label>
+                <textarea id="buyerMessage" name="message" rows={4} required value={form.message} onChange={update} className={fieldClass} />
+              </div>
+              <button type="submit" className="mt-5 w-full rounded-full bg-gradient-to-r from-blue-600 via-sky-500 to-emerald-500 py-3.5 text-sm font-bold text-white">
+                Send inquiry by email
+              </button>
+            </form>
           </div>
         </section>
       </main>
 
-      <footer className="bg-slate-950 text-slate-400 py-10 border-t border-slate-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-center sm:text-left">
-          <div>
-            <span className="font-extrabold text-white">MEDHANYA ENTERPRISES</span> — Unified We Succeed
-          </div>
-          <div>
-            Web: <a href={contact.website} className="text-sky-400 hover:underline">{contact.websiteLabel}</a>
-            {" | "}
-            Email: <a href={`mailto:${contact.email}`} className="text-amber-400 hover:underline">{contact.email}</a>
-            {" | "}
-            Mob: {contact.phone}
-          </div>
+      <footer className="border-t border-sky-100 bg-white py-8 text-sm text-mist">
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+          <p>
+            <span className="font-extrabold text-ink">MEDHANYA ENTERPRISES</span>
+            <span> · Delhi</span>
+          </p>
+          <p>Photography on this preview is illustrative. Product supply is confirmed against specification and documents.</p>
         </div>
       </footer>
     </>

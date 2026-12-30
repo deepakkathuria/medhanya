@@ -2,83 +2,39 @@
 @tailwind components;
 @tailwind utilities;
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-	font-family: 'Plus Jakarta Sans', sans-serif;
+  margin: 0;
+  background: #f8fbff;
+  color: #0f2744;
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 }
 
 section[id],
-#why-us,
-#quote form {
-	scroll-margin-top: 6rem;
+#quote-form {
+  scroll-margin-top: 9rem;
 }
 
-.hero-mesh {
-	background-color: #0f172a;
-	background-image:
-		radial-gradient(at 10% 15%, rgba(14, 165, 233, 0.45) 0px, transparent 50%),
-		radial-gradient(at 88% 12%, rgba(245, 158, 11, 0.35) 0px, transparent 48%),
-		radial-gradient(at 80% 85%, rgba(16, 185, 129, 0.35) 0px, transparent 50%),
-		radial-gradient(at 18% 85%, rgba(99, 102, 241, 0.45) 0px, transparent 50%);
+.hero-light {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(14, 165, 233, 0.16), transparent 32%),
+    radial-gradient(circle at 88% 12%, rgba(245, 158, 11, 0.16), transparent 28%),
+    radial-gradient(circle at 80% 88%, rgba(16, 185, 129, 0.14), transparent 30%),
+    linear-gradient(180deg, #f8fbff 0%, #eef6ff 100%);
 }
 
-.colorful-section-bg {
-	background: linear-gradient(135deg, #f0f9ff 0%, #fefce8 35%, #ecfdf5 70%, #eef2ff 100%);
-}
-
-.glass-card {
-	background: rgba(255, 255, 255, 0.88);
-	backdrop-filter: blur(12px);
-	border: 1px solid rgba(255, 255, 255, 0.7);
-}
-
-.card-zoom img {
-	transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.card-zoom:hover img {
-	transform: scale(1.08);
+.section-tint {
+  background: linear-gradient(135deg, #f0f9ff 0%, #fffbeb 42%, #ecfdf5 100%);
 }
 
 a:hover {
   cursor: pointer;
 }
 
-
-.gradientBg{
-	background: linear-gradient(-45deg, #23a6d5, #23d5ab);
-	background-size: 400% 400%;
-	animation: gradient 15s ease infinite;
-	/* height: 100vh; */
+::selection {
+  background: #1d4e89;
+  color: #ffffff;
 }
-
-@keyframes gradient {
-	0% {
-		background-position: 0% 50%;
-	}
-	50% {
-		background-position: 100% 50%;
-	}
-	100% {
-		background-position: 0% 50%;
-	}
-}
-
-/* width */
-::-webkit-scrollbar {
-	width: 10px;
-  }
-  
-  /* Track */
-  ::-webkit-scrollbar-track {
-	background: #f1f1f1;
-  }
-  
-  /* Handle */
-  ::-webkit-scrollbar-thumb {
-	background: #888;
-  }
-  
-  /* Handle on hover */
-  ::-webkit-scrollbar-thumb:hover {
-	background: #555;
-  }
