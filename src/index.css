@@ -8,26 +8,18 @@ html {
 
 body {
   margin: 0;
-  background: #f8fbff;
-  color: #0f2744;
-  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  background: linear-gradient(135deg, #e0f2fe 0%, #fefce8 38%, #ecfdf5 72%, #eef2ff 100%);
+  color: #1e293b;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
 }
 
-section[id],
-#quote-form {
-  scroll-margin-top: 9rem;
+section[id] {
+  scroll-margin-top: 8.5rem;
 }
 
-.hero-light {
-  background:
-    radial-gradient(circle at 12% 18%, rgba(14, 165, 233, 0.16), transparent 32%),
-    radial-gradient(circle at 88% 12%, rgba(245, 158, 11, 0.16), transparent 28%),
-    radial-gradient(circle at 80% 88%, rgba(16, 185, 129, 0.14), transparent 30%),
-    linear-gradient(180deg, #f8fbff 0%, #eef6ff 100%);
-}
-
-.section-tint {
-  background: linear-gradient(135deg, #f0f9ff 0%, #fffbeb 42%, #ecfdf5 100%);
+.hero-v2 {
+  background: radial-gradient(circle at 15% 20%, #1e40af 0%, #0f172a 65%, #064e3b 100%);
 }
 
 a:hover {
@@ -35,6 +27,6 @@ a:hover {
 }
 
 ::selection {
-  background: #1d4e89;
+  background: #0284c7;
   color: #ffffff;
 }

@@ -13,8 +13,8 @@ export default {
         mist: "#526277",
       },
       fontFamily: {
-        sans: ["Plus Jakarta Sans", "ui-sans-serif", "system-ui", "sans-serif"],
-        display: ["Plus Jakarta Sans", "ui-sans-serif", "system-ui", "sans-serif"],
+        sans: ["Segoe UI", "system-ui", "sans-serif"],
+        display: ["Segoe UI", "system-ui", "sans-serif"],
       },
       boxShadow: {
         card: "0 16px 40px rgba(29, 78, 137, 0.08)",
