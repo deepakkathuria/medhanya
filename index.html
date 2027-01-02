@@ -4,755 +4,448 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Medhanya Enterprises | Bulk Drugs, APIs, Excipients &amp; Food Ingredients – Delhi</title>
-<meta name="description" content="Medhanya Enterprises, Delhi: indenting and trading of bulk drugs, chemicals, excipients, food additives, sweeteners and APIs for pharmaceutical, food, beverage and nutraceutical buyers. Search the product list and request a quote.">
-<meta name="theme-color" content="#0B2A5B">
+<meta name="description" content="Medhanya Enterprises, Delhi: indenting and trading of bulk drugs, chemicals, excipients, food additives, sweeteners and APIs. Search the product list and request a quote.">
+<meta name="theme-color" content="#E5E0C6">
 <link rel="icon" type="image/png" href="assets/logo-full.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#0B2A5B; --blue:#1652A3; --cyan:#13A6C8; --cyan-dark:#0A7F9C; --cyan-soft:#E8F6FA;
-  --orange:#F08A24; --ink:#0F1B2D; --muted:#5A6B82; --line:#DDE5EF; --bg:#F5F8FB; --white:#fff;
-  --wa:#1FA855; --radius:14px;
-  --shadow:0 1px 2px rgba(15,27,45,.05),0 8px 24px rgba(15,27,45,.06);
-  --shadow-lg:0 2px 4px rgba(15,27,45,.04),0 24px 48px rgba(11,42,91,.12);
+  --ivory:#E5E0C6;
+  --sage:#7B9575;
+  --ember:#C4622D;
+  --ink:#243028;
+  --muted:#4E5C50;
+  --paper:#F4F0E2;
+  --line:rgba(36,48,40,.16);
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
+  --display:clamp(56px, 9vw, 124px);
+  --body:clamp(18px, 2.1vw, 30px);
+  --label:clamp(16px, 1.7vw, 26px);
+  --serif:"Fraunces", Georgia, serif;
+  --sans:"Outfit", system-ui, sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{margin:0;font-family:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
-h1,h2,h3,h4{font-family:Manrope,system-ui,sans-serif;line-height:1.2;margin:0 0 .5em;color:var(--navy);letter-spacing:-.015em}
-p{margin:0 0 1em}
-a{color:var(--blue)}
+html{scroll-behavior:smooth;scroll-padding-top:96px;overflow-x:clip}
+body{overflow-x:clip}
+body{margin:0;font-family:var(--sans);font-size:var(--body);line-height:1.45;color:var(--ink);background:var(--ivory);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:80;opacity:.14;mix-blend-mode:multiply;background:url("assets/v6/paper.jpg") center/cover;filter:sepia(.55) hue-rotate(48deg) saturate(.35) brightness(1.15)}
 img{max-width:100%;display:block}
-svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-:focus-visible{outline:3px solid var(--cyan);outline-offset:2px;border-radius:6px}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:.95;margin:0;letter-spacing:-.03em}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.container{width:min(1200px,100% - 40px);margin-inline:auto}
-.section{padding:96px 0}
-.section-alt{background:var(--bg)}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 13px/1 Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan-dark);margin-bottom:16px}
-.eyebrow::before{content:"";width:20px;height:3px;border-radius:2px;background:var(--orange)}
-.section-head{max-width:740px;margin-bottom:44px}
-.section-head h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
-.section-head p{color:var(--muted);font-size:18px;margin:0}
-.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:10px 14px;border-radius:8px;z-index:100}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--ivory);padding:var(--s2);z-index:100}
 .skip:focus{left:8px}
+.wrap{width:min(1200px, calc(100% - 48px));margin-inline:auto}
+.label{font-family:var(--sans);font-size:var(--label);font-weight:500;letter-spacing:.08em;text-transform:uppercase}
 
-/* Buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:10px;font:700 15px/1 Manrope,sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,border-color .2s,color .2s,transform .2s,box-shadow .2s;white-space:nowrap}
-.btn:hover{transform:translateY(-1px)}
-.btn-primary{background:var(--navy);color:#fff}
-.btn-primary:hover{background:var(--blue);box-shadow:0 8px 20px rgba(11,42,91,.22)}
-.btn-wa{background:var(--wa);color:#fff}
-.btn-wa:hover{background:#178D46;box-shadow:0 8px 20px rgba(31,168,85,.28)}
-.btn-accent{background:var(--orange);color:#fff}
-.btn-accent:hover{background:#D9741A}
-.btn-outline{background:#fff;border-color:var(--line);color:var(--navy)}
-.btn-outline:hover{border-color:var(--cyan);color:var(--cyan-dark)}
-.btn-sm{padding:9px 14px;font-size:13px;border-radius:8px}
+/* Buttons: hover, press, success */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);min-height:56px;padding:0 var(--s4);border-radius:999px;border:1px solid transparent;text-decoration:none;font-size:var(--label);font-weight:500;cursor:pointer;transition:transform .2s, background .2s, color .2s, box-shadow .2s, border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active,.btn.is-press{transform:translateY(1px) scale(.98)}
+.btn-ember{background:var(--ember);color:#fff;box-shadow:0 8px 24px rgba(196,98,45,.28)}
+.btn-ember:hover{background:#A84E22}
+.btn-ghost{background:transparent;border-color:currentColor}
+.btn-sage{background:var(--sage);color:#fff}
+.btn.is-ok{background:var(--sage);border-color:var(--sage);color:#fff}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--ember);outline-offset:3px}
 
 /* Header */
-.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(10px);-webkit-backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
-.header-inner{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
-.brand{display:flex;align-items:center;text-decoration:none;min-width:0}
-.brand img{height:50px;width:auto}
-.wordmark{display:flex;flex-direction:column;line-height:1}
-.wordmark b{font:800 22px/1 Manrope,sans-serif;color:var(--navy);letter-spacing:.01em}
-.wordmark b em{font-style:normal;color:var(--cyan-dark)}
-.wordmark small{font:700 10px/1 Manrope,sans-serif;letter-spacing:.26em;color:var(--muted);margin-top:6px;text-transform:uppercase}
-.main-nav ul{display:flex;align-items:center;gap:2px;list-style:none;margin:0;padding:0}
-.main-nav a{display:block;padding:10px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font:600 15px/1.2 Manrope,sans-serif;transition:background .2s,color .2s}
-.main-nav a:hover,.main-nav a.active{color:var(--navy);background:var(--cyan-soft)}
-.main-nav .nav-cta a{background:var(--orange);color:#fff;margin-left:10px;padding:12px 18px}
-.main-nav .nav-cta a:hover{background:#D9741A;color:#fff}
-.menu-toggle{display:none;align-items:center;justify-content:center;width:46px;height:46px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
-.menu-toggle svg{width:22px;height:22px}
-@media (max-width:960px){
-  .menu-toggle{display:inline-flex}
-  .main-nav{position:fixed;left:0;right:0;top:76px;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s;max-height:calc(100vh - 76px);overflow:auto}
-  .main-nav.open{opacity:1;visibility:visible;transform:none}
-  .main-nav ul{flex-direction:column;align-items:stretch;padding:12px 20px 22px;gap:4px}
-  .main-nav a{padding:14px 12px;font-size:16px}
-  .main-nav .nav-cta a{margin:8px 0 0;text-align:center}
+.site-header{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .3s, color .3s}
+.site-header.is-night{color:var(--ivory);background:linear-gradient(180deg, rgba(12,20,15,.92), rgba(12,20,15,.58))}
+.site-header.is-night .nav a{text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.site-header.is-day{background:rgba(229,224,198,.92);backdrop-filter:blur(12px);color:var(--ink);border-bottom:1px solid var(--line)}
+.header-inner{height:80px;display:flex;align-items:center;justify-content:space-between;gap:var(--s3)}
+.brand{display:flex;align-items:center;background:#fff;padding:6px 10px;border-radius:10px;text-decoration:none}
+.brand img{height:48px;width:auto;display:block}
+.nav{display:flex;align-items:center;gap:var(--s1)}
+.nav a{text-decoration:none;font-size:var(--label);padding:8px 12px;border-radius:999px}
+.nav a:hover{background:rgba(123,149,117,.18)}
+.menu-btn{display:none;width:48px;height:48px;border-radius:50%;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+@media (max-width:900px){
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center}
+  .brand img{height:40px}
+  .nav{position:fixed;inset:80px 0 auto 0;display:none;flex-direction:column;align-items:stretch;padding:var(--s3);background:var(--ivory);color:var(--ink);border-bottom:1px solid var(--line)}
+  .nav.open{display:flex}
 }
 
 /* Hero */
-.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#F1F7FC 0%,#fff 100%);padding:72px 0 84px}
-.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(11,42,91,.08) 1px,transparent 1.2px);background-size:22px 22px;-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent 95%);mask-image:linear-gradient(180deg,#000 30%,transparent 95%);pointer-events:none}
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.hero h1{font-size:clamp(34px,4.6vw,56px);font-weight:800;margin-bottom:20px}
-.hero h1 span{color:var(--cyan-dark)}
-.lead{font-size:19px;color:var(--muted);max-width:600px}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 30px}
-.stats{display:flex;flex-wrap:wrap;gap:12px 32px;list-style:none;margin:0 0 26px;padding:0}
-.stats li{display:flex;flex-direction:column;padding-left:14px;border-left:3px solid var(--cyan)}
-.stats b{font:800 26px/1 Manrope,sans-serif;color:var(--navy)}
-.stats span{font-size:14px;color:var(--muted);margin-top:6px}
-.industries{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
-.industries li{padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;font:600 14px Manrope,sans-serif;color:var(--navy)}
-.hero-art{margin:0}
-.hero-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 24px 40px rgba(11,42,91,.10))}
-.hero-art figcaption,.flow figcaption{font-size:13px;color:var(--muted);margin-top:8px}
-.hero-art figcaption{text-align:right}
-.float-a{animation:floaty 6s ease-in-out infinite}
-.float-b{animation:floaty 7s ease-in-out infinite reverse}
-@keyframes floaty{50%{transform:translateY(-8px)}}
-@media (max-width:960px){.hero-grid{grid-template-columns:1fr;gap:36px}.hero{padding:48px 0 64px}.hero-art{max-width:560px}}
+.hero{position:relative;height:190vh;color:var(--ivory)}
+.hero-pin{position:sticky;top:0;height:100vh;overflow:hidden}
+.hero-photo,.hero-night,.hero-burn{position:absolute;inset:0}
+.hero-photo{background:url("assets/v6/sage.jpg") center/cover}
+.hero-night{background:linear-gradient(90deg, rgba(18,28,22,.7), rgba(18,28,22,.22) 58%, rgba(18,28,22,.42))}
+.hero-burn{--hole:36%;background:radial-gradient(circle at 72% 52%, transparent 0, transparent var(--hole), rgba(232,122,48,.96) calc(var(--hole) + 4%), rgba(140,52,18,.96) calc(var(--hole) + 9%), rgba(48,24,12,.98) calc(var(--hole) + 16%), #141c16 calc(var(--hole) + 26%));filter:url(#paperBurn);pointer-events:none}
+.hero.is-revealed{color:var(--ivory)}
+.hero.is-revealed h1,.hero.is-revealed .lead,.hero.is-revealed .label,.hero.is-revealed .scroll-hint{color:#F7F3E6;text-shadow:0 1px 2px rgba(10,18,12,.95), 0 0 14px rgba(10,18,12,.78), 0 2px 22px rgba(10,18,12,.55)}
+.hero.is-revealed .btn-ghost{background:rgba(12,20,15,.55);border-color:#F7F3E6;color:#F7F3E6}
+.burn-filter{position:absolute;width:0;height:0;overflow:hidden}
+.hero .btn-ghost{background:rgba(18,28,22,.42);border-color:rgba(229,224,198,.88);color:var(--ivory);transition:transform .2s, background .55s ease, color .55s ease, border-color .55s ease, box-shadow .2s}
+.hero h1,.hero .lead,.hero .label,.scroll-hint{transition:color .45s ease, text-shadow .45s ease}
+.hero h1,.hero .lead,.hero .label{text-shadow:0 2px 16px rgba(0,0,0,.55)}
+.scroll-hint{color:var(--ivory);text-shadow:0 2px 12px rgba(0,0,0,.6);opacity:1}
+.hero-inner{position:relative;z-index:2;height:100%;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:var(--s5);padding-top:80px}
+.hero h1{font-size:var(--display);max-width:8ch}
+.hero .lead{margin-top:var(--s3);max-width:18ch;font-size:var(--body)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4)}
+.stage{position:relative;height:min(62vh, 560px);filter:drop-shadow(0 24px 40px rgba(0,0,0,.28))}
+#glass{width:100%;height:100%;display:block}
+.glass-fallback{position:absolute;inset:8% 12%;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.4);box-shadow:0 24px 48px rgba(0,0,0,.28)}
+.glass-fallback img{width:100%;height:100%;object-fit:cover}
+.scroll-hint{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);z-index:3;font-size:var(--label);letter-spacing:.12em;text-transform:uppercase}
+@media (max-width:900px){
+  .hero{height:160vh}
+  .hero-inner{grid-template-columns:1fr;align-content:center;padding-top:96px}
+  .stage{height:34vh}
+  .hero h1{font-size:clamp(48px, 14vw, 72px)}
+}
+
+/* Sections */
+.section{padding:var(--s7) 0;position:relative}
+.section h2{font-size:clamp(40px, 6vw, 80px);margin:var(--s2) 0 var(--s3)}
+.section .lead{max-width:28ch;color:var(--muted)}
+.band{background:var(--sage);color:var(--ivory)}
+.band .lead,.band .muted{color:rgba(229,224,198,.86)}
+.photo-band{background:linear-gradient(rgba(229,224,198,.88), rgba(229,224,198,.94)), url("assets/v6/sage-flat.jpg") center/cover}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3);margin-top:var(--s5)}
+.stat{padding:var(--s4);background:rgba(244,240,226,.72);border:1px solid var(--line)}
+.stat b{display:block;font-family:var(--serif);font-size:clamp(40px,5vw,72px);font-weight:500}
+.stat span{font-size:var(--label)}
+@media (max-width:720px){.stats{grid-template-columns:1fr}}
 
 /* Categories */
-[data-c="vitamins"]{--c:#B45309;--c-soft:#FEF3E2}
-[data-c="sweeteners"]{--c:#BE185D;--c-soft:#FCE8F1}
-[data-c="nutritional-supplements"]{--c:#15803D;--c-soft:#E5F5EB}
-[data-c="preservatives"]{--c:#6D28D9;--c-soft:#F0EAFE}
-[data-c="acidulants"]{--c:#8A6A00;--c-soft:#FBF4D3}
-[data-c="antioxidants"]{--c:#C2410C;--c-soft:#FDECE3}
-[data-c="thickeners"]{--c:#0A7F9C;--c-soft:#E8F6FA}
-[data-c="apis"]{--c:#1652A3;--c-soft:#E7EFFA}
-.products-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 32px;flex-wrap:wrap;margin-bottom:40px}
-.products-head .section-head{margin-bottom:0;flex:1 1 480px}
-.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
-.cat-card{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px rgba(15,27,45,.04);transition:border-color .25s,box-shadow .25s,transform .25s}
-.cat-card:hover,.cat-card:focus-within{border-color:var(--c);box-shadow:var(--shadow-lg);transform:translateY(-4px)}
-.cat-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--c-soft)}
-.cat-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.cat-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,31,69,.28),transparent 45%)}
-.cat-card:hover .cat-media img{transform:scale(1.06)}
-.cat-count{position:absolute;z-index:1;top:12px;left:12px;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.95);font:700 12px/1.2 Manrope,sans-serif;color:var(--c);box-shadow:0 2px 8px rgba(8,31,69,.15)}
-.cat-body{flex:1;display:flex;flex-direction:column;padding:0 20px 18px}
-.cat-ill{position:relative;z-index:1;flex:none;margin:-26px 0 8px -2px;width:50px;height:50px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 6px 16px rgba(11,42,91,.14);display:grid;place-items:center}
-.cat-ill svg{width:36px;height:36px}
-.cat-card h3{font-size:19px;font-weight:800;margin:0 0 8px}
-.cat-card p{font-size:15px;line-height:1.5;color:var(--muted);margin:0 0 14px}
-.cat-card .samples{display:flex;flex-wrap:wrap;align-content:flex-start;gap:6px;list-style:none;padding:0;margin:0 0 18px;flex:1}
-.cat-card .samples li{font-size:13px;line-height:1.3;font-weight:600;padding:5px 9px;border-radius:7px;background:var(--c-soft);color:var(--c)}
-.cat-link{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;padding:14px 0 0;border:0;border-top:1px solid var(--line);background:none;font:700 14px Manrope,sans-serif;color:var(--navy);cursor:pointer;text-align:left}
-.cat-link::after{content:"";position:absolute;inset:0;z-index:2}
-.cat-link:focus-visible{outline:none}
-.cat-card:has(.cat-link:focus-visible){outline:3px solid var(--cyan);outline-offset:2px}
-.cat-arrow{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--c-soft);color:var(--c);transition:background .2s,color .2s}
-.cat-arrow svg.i{width:16px;height:16px}
-.cat-card:hover .cat-link{color:var(--c)}
-.cat-card:hover .cat-arrow{background:var(--c);color:#fff}
-.cat-note{font-size:13px;color:var(--muted);margin:14px 0 0;text-align:right}
-@media (max-width:1080px){.cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cat-media{aspect-ratio:2/1}}
-@media (max-width:600px){
-  .cat-grid{gap:12px}
-  .cat-card{border-radius:14px}
-  .cat-media{aspect-ratio:4/3}
-  .cat-count{top:8px;left:8px;font-size:11px;padding:4px 8px}
-  .cat-body{padding:0 12px 12px}
-  .cat-ill{margin:-20px 0 6px -2px;width:38px;height:38px;border-radius:11px}
-  .cat-ill svg{width:28px;height:28px}
-  .cat-card h3{font-size:15px;flex:1;margin-bottom:12px}
-  .cat-card p,.cat-card .samples{display:none}
-  .cat-link{font-size:12px;padding-top:10px}
-  .cat-arrow{width:26px;height:26px}
-  .cat-arrow svg.i{width:14px;height:14px}
-}
-@media (max-width:360px){
-  .cat-body{padding:0 10px 10px}
-  .cat-card h3{font-size:14px;overflow-wrap:anywhere}
-  .cat-link{gap:4px}
-  .cat-arrow{width:22px;height:22px}
-}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s3);margin-top:var(--s5)}
+.cat{position:relative;min-height:360px;overflow:hidden;color:var(--ivory);text-align:left;border:0;padding:0;cursor:pointer;background:var(--ink)}
+.cat img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform .6s}
+.cat:hover img{transform:scale(1.05)}
+.cat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(16,24,18,.08) 20%, rgba(16,24,18,.88))}
+.cat small,.cat b{color:#F4F0E2;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+.cat span,.cat b,.cat small{position:relative;z-index:1}
+.cat-copy{position:absolute;left:var(--s3);right:var(--s3);bottom:var(--s3);z-index:1;display:flex;flex-direction:column;gap:8px}
+.cat b{font-family:var(--serif);font-size:clamp(26px,2.2vw,36px);font-weight:500;overflow-wrap:anywhere}
+.cat small{font-size:var(--label)}
+.note{margin-top:var(--s3);font-size:var(--label);color:var(--muted)}
+@media (max-width:980px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.cat{min-height:240px}.wrap{width:min(1200px, calc(100% - 32px))}}
 
 /* Catalog */
-.catalog{margin-top:56px;scroll-margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);overflow:hidden}
-.catalog-top{padding:28px 28px 22px;background:linear-gradient(135deg,#F1F7FC,#fff 70%);border-bottom:1px solid var(--line)}
-.catalog-head{display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap;margin-bottom:20px}
-.catalog-head h3{font-size:clamp(22px,2.4vw,28px);font-weight:800;margin:0}
-.catalog-layout{display:grid;grid-template-columns:250px minmax(0,1fr)}
+.catalog{margin-top:var(--s5);background:var(--paper);border:1px solid var(--line);min-width:0;overflow:hidden}
+.chips{max-width:100%}
+.catalog-top{padding:var(--s4);display:grid;gap:var(--s3)}
+.catalog-top h3{font-size:clamp(32px,4vw,48px)}
 .search{position:relative}
-.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--muted)}
-.search input{width:100%;padding:15px 48px;border:1.5px solid var(--line);border-radius:12px;font:500 17px "Source Sans 3",sans-serif;color:var(--ink);background:#fff;transition:border-color .2s,box-shadow .2s}
-.search input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
-.search input:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 4px rgba(19,166,200,.15)}
-.search-clear{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:32px;height:32px;border:0;border-radius:8px;background:var(--bg);color:var(--muted);cursor:pointer;font-size:18px;line-height:1}
-.chips{display:flex;flex-direction:column;gap:4px;padding:16px 12px;background:#FAFCFE;border-right:1px solid var(--line)}
-.chip{flex:none;display:flex;align-items:center;gap:10px;border:0;background:transparent;padding:8px 10px;border-radius:10px;font:600 14px/1.25 Manrope,sans-serif;color:var(--ink);cursor:pointer;text-align:left;transition:background .2s,color .2s}
-.chip img,.chip .all-ico{width:30px;height:30px;flex:none;border-radius:8px;object-fit:cover}
-.chip .all-ico{display:grid;place-items:center;background:var(--cyan-soft);color:var(--navy)}
-.chip .all-ico svg.i{width:16px;height:16px}
-.chip span{margin-left:auto;min-width:28px;padding:3px 7px;border-radius:999px;background:#EDF2F7;color:var(--muted);font-size:12px;font-weight:700;text-align:center}
-.chip:hover{background:var(--cyan-soft)}
-.chip[aria-pressed="true"]{background:var(--navy);color:#fff}
-.chip[aria-pressed="true"] span{background:rgba(255,255,255,.16);color:#fff}
-.result-count{font:600 14px Manrope,sans-serif;color:var(--cyan-dark);background:var(--cyan-soft);padding:7px 14px;border-radius:999px;margin:0}
-.catalog-main{min-width:0}
-.table-scroll{max-height:620px;overflow:auto}
+.search input{width:100%;min-height:64px;padding:0 56px 0 var(--s3);border:1px solid var(--line);background:#fff;font-size:var(--label)}
+.search-clear{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;background:transparent;cursor:pointer;font-size:24px}
+.chips{display:flex;gap:8px;overflow:auto;padding:0 var(--s4) var(--s3)}
+.chip{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;cursor:pointer;font-size:var(--label)}
+.chip[aria-pressed="true"]{background:var(--sage);color:#fff;border-color:var(--sage)}
+.table-scroll{max-height:640px;overflow:auto}
 table{width:100%;border-collapse:collapse}
-thead th{position:sticky;top:0;z-index:1;text-align:left;font:700 12px Manrope,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:#F8FAFC;padding:14px 20px;box-shadow:inset 0 -1px 0 var(--line)}
-tbody td{padding:12px 20px;border-bottom:1px solid #EAF0F6;vertical-align:middle}
-tbody tr:last-child td{border-bottom:0}
-tbody tr{transition:background .15s}
-tbody tr:hover{background:#F6FAFD}
-.col-num{width:64px;color:#8A9AB0;font-variant-numeric:tabular-nums;font-size:14px}
-.p-wrap{display:flex;align-items:center;gap:12px}
-.p-ico{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--c-soft)}
-.p-ico svg{width:26px;height:26px}
-.p-name{font-weight:600;line-height:1.35}
-.cat-pill{display:inline-flex;align-items:center;gap:7px;font-size:13px;line-height:1.3;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--c-soft);color:var(--c)}
-.cat-pill::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:currentColor}
-.col-act{text-align:right;width:180px}
-.col-act .btn svg.i{width:15px;height:15px}
-tbody tr:hover .col-act .btn{border-color:var(--navy);background:var(--navy);color:#fff}
-.empty{padding:64px 24px;text-align:center}
-.empty-ico{width:60px;height:60px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:var(--cyan-soft);color:var(--cyan-dark)}
-.empty-ico svg.i{width:26px;height:26px}
-.empty h4{font-size:20px;overflow-wrap:anywhere}
-.empty p{color:var(--muted)}
-.catalog-note{font-size:14px;color:var(--muted);margin:0;padding:14px 28px;border-top:1px solid var(--line);background:#FAFCFE}
-@media (max-width:960px){
-  .catalog-layout{grid-template-columns:minmax(0,1fr)}
-  .chips{flex-direction:row;flex-wrap:wrap;gap:8px;padding:14px 20px;border-right:0;border-bottom:1px solid var(--line)}
-  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 8px 5px 5px;gap:8px}
-  .chip img,.chip .all-ico{width:26px;height:26px;border-radius:50%}
-  .chip[aria-pressed="true"]{border-color:var(--navy)}
-  thead th,tbody td{padding-left:12px;padding-right:12px}
-  .col-num{width:48px}
-  .col-act{width:1%}
-  .col-act .btn{white-space:nowrap}
-}
-@media (max-width:760px){.col-num{display:none}}
-@media (max-width:640px){
-  .catalog{border-radius:16px;margin-top:40px}
-  .catalog-top{padding:20px 16px 16px}
-  .chips{flex-wrap:nowrap;overflow-x:auto;padding:12px 16px;scrollbar-width:none}
-  .chips::-webkit-scrollbar{display:none}
-  .table-scroll{max-height:640px}
+th,td{text-align:left;padding:16px 24px;border-bottom:1px solid var(--line);font-size:var(--label);vertical-align:middle}
+th{position:sticky;top:0;background:var(--paper)}
+.p-name{font-weight:500}
+.empty{padding:var(--s6) var(--s4);text-align:center}
+.catalog-note{padding:var(--s3) var(--s4);font-size:var(--label);color:var(--muted)}
+@media (max-width:720px){
   thead{display:none}
   table,tbody,tr,td{display:block;width:100%}
-  tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;padding:14px 16px;border-bottom:1px solid #EAF0F6}
-  tbody tr:last-child{border-bottom:0}
-  tbody td{padding:0;border:0}
-  .col-num,.p-ico{display:none}
-  td.c-cell{grid-row:2}
-  td.col-act{grid-column:2;grid-row:1 / span 2;align-self:center;width:auto}
-  .col-act .btn{padding:9px 10px;font-size:12px}
-  .col-act .btn svg.i{display:none}
-  .catalog-note{padding:12px 16px}
+  tr{padding:16px;border-bottom:1px solid var(--line)}
+  td{padding:4px 0;border:0}
+  .col-num{display:none}
 }
 
 /* About */
-.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
-.emblem-card{position:sticky;top:110px;background:linear-gradient(160deg,#fff 0%,var(--cyan-soft) 100%);border:1px solid var(--line);border-radius:20px;padding:40px 32px;text-align:center}
-.emblem-card img{width:min(300px,100%);margin:0 auto}
-.emblem-fallback{display:flex;flex-direction:column;align-items:center;gap:16px}
-.monogram{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(from 200deg,var(--navy),var(--cyan),var(--navy));box-shadow:inset 0 0 0 10px rgba(255,255,255,.85),0 16px 32px rgba(11,42,91,.18);font:800 54px Manrope,sans-serif;color:#fff}
-.emblem-fallback b{font:800 24px Manrope,sans-serif;color:var(--navy)}
-.tagline{display:inline-block;margin-top:18px;font:700 14px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan-dark)}
-.tagline::before,.tagline::after{content:"—";color:var(--orange);margin:0 8px}
-.about-text p{font-size:18px;color:#2A3A50}
-.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
-.pillar{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
-.pillar b{display:block;font:700 15px Manrope,sans-serif;color:var(--navy)}
-.pillar span{font-size:14px;color:var(--muted)}
-.flow{margin:56px 0 0;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:28px 28px 20px}
-.flow h3{font-size:20px;margin-bottom:16px}
-.flow-scroll{overflow-x:auto}
-.flow svg{width:100%;height:auto;display:block;min-width:620px}
-.flow text.fl{font:700 14px Manrope,sans-serif;fill:var(--navy)}
-.flow-line{fill:none;stroke:var(--cyan);stroke-width:2.5;stroke-dasharray:6 8;animation:flowdash 1.4s linear infinite}
-@keyframes flowdash{to{stroke-dashoffset:-28}}
-@media (max-width:960px){.about-grid{grid-template-columns:1fr;gap:36px}.emblem-card{position:static}.pillars{grid-template-columns:repeat(2,1fr)}}
+.about{display:grid;grid-template-columns:.92fr 1.08fr;gap:var(--s4) var(--s5);align-items:stretch}
+.about-head{grid-column:1/-1;display:grid;grid-template-columns:148px minmax(0,1fr);gap:var(--s3);align-items:center}
+.about-logo{width:148px;height:auto;display:block;background:#fff;border-radius:16px;padding:10px;margin:0}
+.about-head .label{margin:0}
+.about-head h2{margin:8px 0 0;font-size:clamp(40px,5vw,72px)}
+.about-copy{min-width:0}
+.about figure{margin:0;position:relative;display:flex;flex-direction:column;min-height:100%}
+.about figure img{width:100%;flex:1;min-height:520px;height:100%;object-fit:cover;object-position:center top}
+.about figcaption,.shot figcaption{margin-top:8px;font-size:var(--label);color:var(--muted)}
+.about p+p{margin-top:var(--s3)}
+.pillars{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s2);margin:0}
+.pillar{padding:var(--s3);background:rgba(244,240,226,.7);border:1px solid var(--line)}
+.pillar b{display:block;font-size:var(--label)}
+@media (max-width:900px){
+  .about{grid-template-columns:1fr;gap:var(--s3)}
+  .about-head{grid-template-columns:112px minmax(0,1fr);gap:var(--s2)}
+  .about-logo{width:112px}
+  .about figure{display:block;min-height:0}
+  .about figure img{flex:none;height:380px;min-height:0}
+  .pillars{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .about-head{grid-template-columns:96px minmax(0,1fr)}
+  .about-logo{width:96px;padding:8px;border-radius:12px}
+  .about-head h2{font-size:clamp(30px,8.2vw,40px)}
+  .about figure img{height:300px}
+  .pillars{grid-template-columns:1fr}
+}
 
-/* Vision */
-.vision{background-color:var(--navy);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='98' viewBox='0 0 56 98'%3E%3Cpath d='M28 66L0 50V18L28 2l28 16v32L28 66zM28 66v32' fill='none' stroke='%23ffffff' stroke-opacity='.06' stroke-width='1.5'/%3E%3C/svg%3E");color:#C9D7EA;position:relative;overflow:hidden}
-.vision::before{content:"";position:absolute;width:640px;height:640px;left:-220px;bottom:-320px;border-radius:50%;background:radial-gradient(circle,rgba(19,166,200,.28),transparent 65%)}
-.vision::after{content:"";position:absolute;width:420px;height:420px;right:-140px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgba(240,138,36,.14),transparent 65%)}
-.vision .container{position:relative;z-index:1}
-.vision .eyebrow{color:#7FD6EA}
-.vision h2{color:#fff}
-.vmg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.vmg article{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:30px 28px;backdrop-filter:blur(2px)}
-.vmg .label{display:flex;align-items:center;gap:10px;font:700 13px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7FD6EA;margin-bottom:16px}
-.vmg .label i{font-style:normal;color:var(--orange)}
-.vmg p{font:500 20px/1.45 Manrope,sans-serif;color:#fff;margin:0}
-@media (max-width:860px){.vmg{grid-template-columns:1fr}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5);align-items:center}
+.shot{margin:0}
+.shot img{width:100%;height:420px;object-fit:cover}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
 
-/* Documents */
-.docs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.doc-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px}
-.doc-icon{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--cyan-soft);color:var(--cyan-dark);margin-bottom:18px}
-.doc-icon svg{width:26px;height:26px}
-.doc-card h3{font-size:19px;margin-bottom:4px}
-.doc-card .abbr{font:700 12px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:10px}
-.doc-card p{font-size:15px;color:var(--muted);margin:0}
-.commit{margin-top:24px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:var(--cyan-soft);border:1px solid #C3E7F1;border-radius:var(--radius);padding:26px 28px}
-.commit blockquote{margin:0;font:600 19px/1.45 Manrope,sans-serif;color:var(--navy);max-width:720px}
-.commit cite{display:block;margin-top:6px;font:500 14px "Source Sans 3",sans-serif;color:var(--muted);font-style:normal}
-@media (max-width:860px){.docs-grid{grid-template-columns:1fr}}
+.vmg{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3)}
+.vmg article{padding:var(--s4);border:1px solid rgba(229,224,198,.28)}
+.vmg p{margin-top:var(--s3);font-family:var(--serif);font-size:clamp(24px,2.4vw,36px);line-height:1.2}
+@media (max-width:800px){.vmg{grid-template-columns:1fr}}
+
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3)}
+.doc{padding:var(--s4);background:var(--paper);border:1px solid var(--line)}
+.doc h3{font-size:clamp(28px,3vw,40px);margin:var(--s2) 0}
+@media (max-width:800px){.docs{grid-template-columns:1fr}}
 
 /* Contact */
-.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
-.contact-list{display:grid;gap:12px;margin-bottom:28px}
-.contact-item{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
-.contact-item .ci{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:var(--cyan-soft);color:var(--cyan-dark);flex:none}
-.contact-item .ci.wa{background:#E6F7EC;color:var(--wa)}
-.contact-item small{display:block;font:700 12px Manrope,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.contact-item a,.contact-item address{font-style:normal;font-weight:600;color:var(--ink);text-decoration:none;font-size:17px;overflow-wrap:anywhere}
-.contact-item a:hover{color:var(--cyan-dark)}
-.contact-item .sub{display:inline-block;font-size:14px;font-weight:600;color:var(--cyan-dark);margin-top:2px}
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:s}
-.steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--muted)}
-.steps li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font:700 13px Manrope,sans-serif}
-.steps b{color:var(--ink)}
-.form-card{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:32px;scroll-margin-top:96px}
-.form-card h3{font-size:24px;margin-bottom:4px}
-.form-card > p{color:var(--muted);font-size:15px}
-.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px;margin-top:22px}
-.field{display:flex;flex-direction:column;gap:6px}
-.field.full{grid-column:1 / -1}
-.field label,.field legend{font:600 14px Manrope,sans-serif;color:var(--navy)}
-.opt{font-weight:500;color:var(--muted)}
-.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font:500 16px "Source Sans 3",sans-serif;color:var(--ink);background:#fff;transition:border-color .2s,box-shadow .2s}
-.field textarea{min-height:96px;resize:vertical}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 4px rgba(19,166,200,.15)}
-.field .hint{font-size:13px;color:var(--muted)}
-fieldset.field{border:0;padding:0;margin:0}
-.checks{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
-.checks label{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:1.5px solid var(--line);border-radius:10px;font:600 14px "Source Sans 3",sans-serif;color:var(--ink);cursor:pointer}
-.checks input{width:16px;height:16px;accent-color:var(--navy)}
-.form-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.form-status{margin-top:16px;padding:12px 14px;border-radius:10px;background:var(--cyan-soft);color:var(--navy);font-size:15px}
-@media (max-width:960px){.contact-grid{grid-template-columns:1fr}}
-@media (max-width:560px){.fields{grid-template-columns:1fr}.form-card{padding:24px 20px}.form-actions .btn{width:100%}}
+.contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:var(--s5)}
+.contact>*,.form,.fields,.field{min-width:0}
+.field input,.field select,.field textarea{width:100%;min-width:0}
+.contact-list{display:grid;gap:var(--s2)}
+.contact-item{padding:var(--s3);background:rgba(244,240,226,.75);border:1px solid var(--line)}
+.contact-item small{display:block;font-size:var(--label);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.contact-item a,.contact-item address{font-style:normal;text-decoration:none;font-weight:500}
+.form{padding:var(--s4);background:var(--paper);border:1px solid var(--line)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);margin-top:var(--s3)}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+.field label,.field legend{font-size:var(--label)}
+.field input,.field select,.field textarea{min-height:56px;padding:12px 16px;border:1px solid var(--line);background:#fff;font-size:var(--label)}
+.field textarea{min-height:120px}
+.checks{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.form-actions{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4)}
+.form-status{margin-top:var(--s3);padding:var(--s2);background:rgba(123,149,117,.18)}
+@media (max-width:1024px){.contact{grid-template-columns:1fr}}
+@media (max-width:900px){.fields{grid-template-columns:1fr}}
 
-/* Footer */
-.site-footer{background:#081F45;color:#B9CDE6;padding:64px 0 28px;font-size:15px}
-.footer-grid{display:grid;grid-template-columns:1.3fr .8fr 1.2fr 1fr;gap:36px}
-.site-footer h4{color:#fff;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px}
-.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.site-footer a{color:#DCE6F2;text-decoration:none}
-.site-footer a:hover{color:#7FD6EA}
-.site-footer address{font-style:normal}
-.f-brand b{display:block;font:800 22px Manrope,sans-serif;color:#fff}
-.f-brand .tl{display:block;font:700 12px Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#7FD6EA;margin:6px 0 14px}
-.footer-bottom{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:14px}
-@media (max-width:960px){.footer-grid{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
+footer{background:#1C2820;color:var(--ivory);padding:var(--s6) 0 var(--s4)}
+.footer-grid{display:grid;grid-template-columns:1.3fr .8fr 1.2fr 1fr;gap:var(--s4)}
+.footer-logo{width:168px;height:auto;display:block;background:#fff;border-radius:16px;padding:12px;margin-bottom:var(--s2)}
+footer ul{list-style:none;margin:var(--s2) 0 0;padding:0;display:grid;gap:8px}
+footer a{color:var(--ivory);text-decoration:none;font-size:var(--label)}
+footer p, footer address, footer li{font-size:var(--label);font-style:normal}
+.footer-bottom{margin-top:var(--s5);padding-top:var(--s3);border-top:1px solid rgba(229,224,198,.2);display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:wrap;font-size:var(--label)}
+@media (max-width:800px){.footer-grid{grid-template-columns:1fr}}
 
-/* Floating WhatsApp */
-.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;display:inline-flex;align-items:center;gap:10px;background:var(--wa);color:#fff;text-decoration:none;padding:15px;border-radius:999px;box-shadow:0 12px 28px rgba(31,168,85,.38);font:700 15px Manrope,sans-serif;transition:transform .2s}
-.wa-float:hover{transform:translateY(-2px)}
-.wa-float svg{width:26px;height:26px}
-.wa-float span{display:none}
-@media (min-width:768px){.wa-float{padding:13px 20px 13px 16px}.wa-float span{display:inline}}
+.wa{position:fixed;right:16px;bottom:16px;z-index:50;background:#1F8A4C;color:#fff;text-decoration:none;padding:16px 20px;border-radius:999px;font-size:var(--label);box-shadow:0 12px 24px rgba(0,0,0,.18)}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  *{transition:none!important;animation:none!important}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero{height:100vh}
+  .hero-burn{display:none}
 }
 </style>
 </head>
 <body>
-
-<!-- UI icon sprite -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
-  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
-  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9 10.5c.4 1.7 2.8 4.1 4.5 4.5l1.3-1.3 2 .9-.6 1.8c-3.6.3-8.4-4.5-8.1-8.1l1.8-.6.9 2z"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
-  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
-  <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M8 13h8M8 17h5"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
-  <symbol id="i-clip" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4M12 16h4M8 11h.01M8 16h.01"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
-</svg>
-
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site-header">
-  <div class="container header-inner">
-    <a class="brand" href="#home" aria-label="Medhanya Enterprises – home">
-      <img src="assets/logo.png" alt="Medhanya Enterprises" width="180" height="50"
-           onerror="this.hidden=true;this.nextElementSibling.hidden=false">
-      <span class="wordmark" hidden><b>MEDHANYA <em>ENTERPRISES</em></b><small>Unified we Succeed</small></span>
+<header class="site-header is-night" id="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#home" aria-label="Medhanya Enterprises home">
+      <img src="assets/logo-header.png" alt="Medhanya Enterprises">
     </a>
-    <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
-      <svg class="i"><use href="#i-menu"/></svg>
-    </button>
-    <nav class="main-nav" id="main-nav" aria-label="Main">
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#products">Products</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#vision">Vision</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li class="nav-cta"><a href="#rfq">Request Quote</a></li>
-      </ul>
+    <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#vision">Vision</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-ember" href="#rfq">Request Quote</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-
-<!-- HERO -->
 <section class="hero" id="home">
-  <div class="container hero-grid">
-    <div>
-      <span class="eyebrow">Indenting &amp; Trading · Delhi</span>
-      <h1>Pharma &amp; food ingredients, <span>sourced for manufacturers.</span></h1>
-      <p class="lead">Medhanya Enterprises trades bulk drugs, chemicals, excipients, food additives, sweeteners and APIs for pharmaceutical, food, beverage and nutraceutical buyers.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#products">View Products <svg class="i"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-wa" href="https://wa.me/919818906518?text=Hello%20Medhanya%20Enterprises%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg> WhatsApp Us</a>
+  <div class="hero-pin">
+    <div class="hero-photo" aria-hidden="true"></div>
+    <div class="hero-night" id="hero-night" aria-hidden="true"></div>
+    <div class="hero-burn" id="hero-burn" aria-hidden="true"></div>
+    <svg class="burn-filter" aria-hidden="true" focusable="false">
+      <filter id="paperBurn" x="-12%" y="-12%" width="124%" height="124%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="7" result="n"></feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="36" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+      </filter>
+    </svg>
+    <div class="wrap hero-inner">
+      <div>
+        <p class="label">Indenting &amp; trading · Delhi</p>
+        <h1>Ingredients.</h1>
+        <p class="lead">Bulk drugs, excipients, food additives, sweeteners and APIs, sourced for manufacturers.</p>
+        <div class="hero-actions">
+          <a class="btn btn-ember" href="#products">View products</a>
+          <a class="btn btn-ghost" href="#rfq">Request quote</a>
+        </div>
       </div>
-      <ul class="stats">
-        <li><b data-cat-total></b><span>Product categories</span></li>
-        <li><b data-total></b><span>Products listed</span></li>
-        <li><b>Delhi</b><span>Office</span></li>
-      </ul>
-      <ul class="industries" aria-label="Buyer industries">
-        <li>Pharmaceutical</li><li>Food</li><li>Beverage</li><li>Nutraceutical</li>
-      </ul>
+      <div class="stage" id="stage">
+        <canvas id="glass" aria-hidden="true"></canvas>
+        <div class="glass-fallback" id="glass-fallback" hidden>
+          <img src="assets/v6/citrus.jpg" alt="Citrus fruit arranged on a wooden board">
+        </div>
+      </div>
     </div>
-
-    <figure class="hero-art">
-      <svg viewBox="0 0 560 480" role="img" aria-labelledby="hero-art-t">
-        <title id="hero-art-t">Illustration of ingredient drums, a sack, a laboratory flask, a capsule and molecules</title>
-        <defs>
-          <linearGradient id="h-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E3F4F9"/><stop offset="1" stop-color="#F3F7FB"/></linearGradient>
-          <linearGradient id="h-drum" x1="0" x2="1"><stop offset="0" stop-color="#0B2A5B"/><stop offset=".5" stop-color="#1F5CB0"/><stop offset="1" stop-color="#0B2A5B"/></linearGradient>
-          <linearGradient id="h-drum2" x1="0" x2="1"><stop offset="0" stop-color="#0E8FB0"/><stop offset=".5" stop-color="#3CC3E0"/><stop offset="1" stop-color="#0E8FB0"/></linearGradient>
-          <linearGradient id="h-liq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4FCBE6"/><stop offset="1" stop-color="#1396B8"/></linearGradient>
-          <clipPath id="h-flask"><path d="M232 240 200 378q-3 17 14 17h62q17 0 14-17L258 240z"/></clipPath>
-        </defs>
-
-        <rect x="16" y="16" width="528" height="448" rx="36" fill="url(#h-bg)"/>
-        <g stroke="#0B2A5B" stroke-opacity=".05"><path d="M16 120h528M16 220h528M16 320h528M140 16v448M280 16v448M420 16v448"/></g>
-        <path d="M40 396h480" stroke="#0B2A5B" stroke-opacity=".12" stroke-width="2" stroke-linecap="round"/>
-
-        <!-- molecule 1 -->
-        <g class="float-a">
-          <path d="M159.4 93 195 72M195 72l37 18M100.6 127 70 147" stroke="#0B2A5B" stroke-width="3" stroke-linecap="round"/>
-          <path d="M130 76l29.4 17v34L130 144l-29.4-17V93z" fill="#fff" stroke="#0B2A5B" stroke-width="3" stroke-linejoin="round"/>
-          <circle cx="130" cy="110" r="17" fill="none" stroke="#13A6C8" stroke-width="2.5"/>
-          <circle cx="195" cy="72" r="9" fill="#13A6C8"/>
-          <circle cx="232" cy="90" r="7" fill="#F08A24"/>
-          <circle cx="70" cy="147" r="8" fill="#1652A3"/>
-        </g>
-
-        <!-- molecule 2 -->
-        <g class="float-b">
-          <path d="M450 94V70M472.5 133 496 147" stroke="#0B2A5B" stroke-width="3" stroke-linecap="round"/>
-          <path d="M450 94l22.5 13v26L450 146l-22.5-13v-26z" fill="#E8F6FA" stroke="#13A6C8" stroke-width="3" stroke-linejoin="round"/>
-          <circle cx="450" cy="64" r="7" fill="#F08A24"/>
-          <circle cx="500" cy="150" r="6" fill="#0B2A5B"/>
-          <circle cx="450" cy="120" r="5" fill="#13A6C8"/>
-        </g>
-
-        <!-- tablet + capsule -->
-        <g class="float-b">
-          <circle cx="270" cy="70" r="14" fill="#fff" stroke="#0B2A5B" stroke-width="3"/>
-          <path d="M261 70h18" stroke="#0B2A5B" stroke-width="3" stroke-linecap="round"/>
-        </g>
-        <g class="float-a">
-          <g transform="translate(318 150) rotate(-28)">
-            <rect x="-42" y="-16" width="84" height="32" rx="16" fill="#fff"/>
-            <path d="M0-16h-26a16 16 0 0 0 0 32H0z" fill="#F08A24"/>
-            <rect x="-42" y="-16" width="84" height="32" rx="16" fill="none" stroke="#0B2A5B" stroke-width="3"/>
-            <path d="M0-16v32" stroke="#0B2A5B" stroke-width="3"/>
-            <path d="M12-7h16" stroke="#13A6C8" stroke-width="3" stroke-linecap="round"/>
-          </g>
-        </g>
-
-        <!-- document tag -->
-        <g class="float-a">
-          <rect x="404" y="168" width="124" height="44" rx="12" fill="#0B2A5B" opacity=".08"/>
-          <rect x="404" y="164" width="124" height="44" rx="12" fill="#fff"/>
-          <rect x="416" y="175" width="17" height="22" rx="3" fill="#E8F6FA" stroke="#13A6C8" stroke-width="2"/>
-          <path d="M420 182h9M420 188h6" stroke="#13A6C8" stroke-width="2" stroke-linecap="round"/>
-          <text x="442" y="191" font-family="Manrope, sans-serif" font-size="13" font-weight="700" fill="#0B2A5B">COA · MSDS</text>
-        </g>
-
-        <!-- sack -->
-        <ellipse cx="135" cy="398" rx="62" ry="8" fill="#0B2A5B" opacity=".08"/>
-        <path d="M78 396q-10-52 12-82h90q22 30 12 82z" fill="#fff" stroke="#0B2A5B" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M90 314q45-26 90 0" fill="#E8F6FA" stroke="#0B2A5B" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M128 304l7-10 7 10" fill="none" stroke="#F08A24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-        <rect x="104" y="338" width="62" height="34" rx="5" fill="#E8F6FA"/>
-        <rect x="104" y="338" width="7" height="34" rx="2" fill="#F08A24"/>
-        <rect x="118" y="347" width="38" height="5" rx="2" fill="#0B2A5B"/>
-        <rect x="118" y="357" width="28" height="4" rx="2" fill="#9FB3CC"/>
-
-        <!-- flask -->
-        <ellipse cx="245" cy="398" rx="52" ry="7" fill="#0B2A5B" opacity=".08"/>
-        <rect x="232" y="196" width="26" height="46" fill="#fff"/>
-        <path d="M232 240 200 378q-3 17 14 17h62q17 0 14-17L258 240z" fill="#fff" fill-opacity=".9"/>
-        <g clip-path="url(#h-flask)">
-          <path d="M190 318q12-8 24 0t24 0 24 0 24 0 24 0V400H190z" fill="url(#h-liq)"/>
-          <circle cx="236" cy="352" r="5" fill="#fff" opacity=".55"/>
-          <circle cx="254" cy="368" r="3.5" fill="#fff" opacity=".55"/>
-          <circle cx="222" cy="376" r="4" fill="#fff" opacity=".55"/>
-        </g>
-        <path d="M232 198v42M258 198v42" stroke="#0B2A5B" stroke-width="3"/>
-        <path d="M232 240 200 378q-3 17 14 17h62q17 0 14-17L258 240" fill="none" stroke="#0B2A5B" stroke-width="3" stroke-linejoin="round"/>
-        <rect x="224" y="188" width="42" height="12" rx="4" fill="#0B2A5B"/>
-        <path d="M252 282h10M252 298h10" stroke="#0B2A5B" stroke-width="2" stroke-linecap="round" opacity=".45"/>
-
-        <!-- drum 2 (cyan) -->
-        <ellipse cx="465" cy="398" rx="50" ry="8" fill="#0B2A5B" opacity=".08"/>
-        <rect x="425" y="284" width="80" height="112" rx="8" fill="url(#h-drum2)"/>
-        <ellipse cx="465" cy="284" rx="40" ry="10" fill="#7ADBEF"/>
-        <ellipse cx="465" cy="284" rx="30" ry="6" fill="#13A6C8" opacity=".5"/>
-        <rect x="425" y="318" width="80" height="5" fill="#0A6F88" opacity=".45"/>
-        <rect x="425" y="360" width="80" height="5" fill="#0A6F88" opacity=".45"/>
-
-        <!-- drum 1 (navy) -->
-        <ellipse cx="360" cy="398" rx="74" ry="10" fill="#0B2A5B" opacity=".1"/>
-        <rect x="300" y="228" width="120" height="168" rx="10" fill="url(#h-drum)"/>
-        <ellipse cx="360" cy="228" rx="60" ry="14" fill="#3A78CC"/>
-        <ellipse cx="360" cy="228" rx="46" ry="9" fill="#0B2A5B" opacity=".35"/>
-        <circle cx="380" cy="226" r="5" fill="#F08A24"/>
-        <rect x="300" y="272" width="120" height="6" fill="#071D40" opacity=".5"/>
-        <rect x="300" y="352" width="120" height="6" fill="#071D40" opacity=".5"/>
-        <rect x="326" y="290" width="68" height="46" rx="5" fill="#fff"/>
-        <rect x="334" y="299" width="36" height="6" rx="2" fill="#0B2A5B"/>
-        <rect x="334" y="311" width="50" height="4" rx="2" fill="#9FB3CC"/>
-        <rect x="334" y="320" width="30" height="4" rx="2" fill="#9FB3CC"/>
-        <circle cx="383" cy="302" r="5" fill="#F08A24"/>
-
-        <!-- sparkles -->
-        <path d="M522 252v12M516 258h12" stroke="#F08A24" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M58 238v12M52 244h12" stroke="#13A6C8" stroke-width="2.5" stroke-linecap="round"/>
-        <circle cx="300" cy="44" r="4" fill="#13A6C8" opacity=".6"/>
-        <circle cx="64" cy="66" r="5" fill="#F08A24" opacity=".7"/>
-      </svg>
-      <figcaption>Illustrative artwork</figcaption>
-    </figure>
+    <p class="scroll-hint">Scroll</p>
   </div>
 </section>
 
-<!-- PRODUCTS -->
-<section class="section section-alt" id="products">
-  <div class="container">
-    <div class="products-head">
-      <div class="section-head">
-        <span class="eyebrow">Products</span>
-        <h2>Eight categories. One inquiry.</h2>
-        <p>Choose a category to filter the full list, or search by product name below. Each product has its own quote button.</p>
-      </div>
-      <a class="btn btn-outline" href="#catalog" data-filter="all"><svg class="i"><use href="#i-search"/></svg> Search all products</a>
+<section class="section photo-band" id="intro">
+  <div class="wrap">
+    <p class="label">The house</p>
+    <h2>A clear list for every inquiry.</h2>
+    <p class="lead">Eight categories. Eighty-eight products. One inquiry for grade, quantity and documents.</p>
+    <div class="stats">
+      <div class="stat"><b data-cat-total>8</b><span>Categories</span></div>
+      <div class="stat"><b data-total>88</b><span>Products</span></div>
+      <div class="stat"><b>Delhi</b><span>Office</span></div>
     </div>
+  </div>
+</section>
+
+<section class="section" id="products">
+  <div class="wrap">
+    <p class="label">Products</p>
+    <h2>Choose a category.</h2>
+    <p class="lead">Open a category to filter the full list, or search by product name.</p>
     <div class="cat-grid" id="cat-grid"></div>
-    <p class="cat-note">Category images are for illustration only.</p>
+    <p class="note">Photographs are illustrative. They are not product pack shots.</p>
 
     <div class="catalog" id="catalog">
       <div class="catalog-top">
-        <div class="catalog-head">
-          <h3>Full product list</h3>
-          <p class="result-count" id="result-count" aria-live="polite"></p>
-        </div>
+        <h3>Full product list</h3>
+        <p class="label" id="result-count" aria-live="polite"></p>
         <div class="search">
-          <svg class="i"><use href="#i-search"/></svg>
-          <label for="search" class="sr">Search products</label>
-          <input id="search" type="search" placeholder="Search products — e.g. Sucralose, Citric Acid, Azithromycin" autocomplete="off">
+          <label class="sr" for="search">Search products</label>
+          <input id="search" type="search" placeholder="Search products" autocomplete="off">
           <button class="search-clear" type="button" id="search-clear" aria-label="Clear search" hidden>×</button>
         </div>
       </div>
-      <div class="catalog-layout">
       <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
-      <div class="catalog-main">
-      <div class="table-wrap" id="table-wrap">
+      <div id="table-wrap">
         <div class="table-scroll">
           <table>
-            <thead><tr><th class="col-num">#</th><th>Product</th><th>Category</th><th class="col-act"><span class="sr">Action</span></th></tr></thead>
+            <thead><tr><th>#</th><th>Product</th><th>Category</th><th><span class="sr">Quote</span></th></tr></thead>
             <tbody id="product-rows"></tbody>
           </table>
         </div>
       </div>
       <div class="empty" id="empty" hidden>
-        <div class="empty-ico"><svg class="i"><use href="#i-search"/></svg></div>
-        <h4>No match for “<span id="empty-q"></span>”</h4>
-        <p>It may be listed under a different name. Send us your requirement and our team will check.</p>
-        <button class="btn btn-primary" type="button" id="empty-ask">Ask about this product</button>
+        <h3>No match for “<span id="empty-q"></span>”</h3>
+        <p>Send the name you use and our team will check.</p>
+        <button class="btn btn-ember" type="button" id="empty-ask">Ask about this product</button>
       </div>
-      </div>
-      </div>
-      <p class="catalog-note">Grades, specifications and pack sizes vary by product. Share your requirement in the quote form.</p>
+      <p class="catalog-note">Grades, specifications and pack sizes vary by product.</p>
     </div>
   </div>
 </section>
 
-<!-- ABOUT -->
-<section class="section" id="about">
-  <div class="container">
-    <div class="about-grid">
-      <div class="emblem-card">
-        <img src="assets/logo-full.png" alt="Medhanya Enterprises emblem" width="300" height="300"
-             onerror="this.hidden=true;this.nextElementSibling.hidden=false">
-        <div class="emblem-fallback" hidden><div class="monogram" aria-hidden="true">M</div><b>Medhanya Enterprises</b></div>
-        <span class="tagline">Unified we Succeed</span>
-      </div>
-      <div class="about-text">
-        <span class="eyebrow">About us</span>
-        <h2 style="font-size:clamp(28px,3.4vw,40px)">About Medhanya Enterprises</h2>
-        <p>With pleasure we introduce ourselves, MEDHANYA ENTERPRISES, a trading company in the industry. We are specialized in indenting and trading of quality Bulk Drugs, Chemicals, Excipients, Food Additives &amp; Sweeteners. API's and are poised to achieve excellence on strength of its skilled and motivated and enthusiastic team, concern for safety, health, environment and commitment to do business with ethics.</p>
-        <p>Value creation for our customers is at the core of what we do. We achieve this through partnership with our customers and supporting them in meeting their goals in terms of quality, time, costs &amp; after sales. We have made our presence felt in the highly competitive field of APIs, Food Additives and Sweeteners by offering customers the highest quality, cost-competitive products with a short development time.</p>
-        <div class="pillars">
-          <div class="pillar"><b>Quality</b><span>Supporting your quality goals</span></div>
-          <div class="pillar"><b>Time</b><span>Short development time</span></div>
-          <div class="pillar"><b>Cost</b><span>Cost-competitive products</span></div>
-          <div class="pillar"><b>After sales</b><span>Partnership beyond the order</span></div>
-        </div>
+<section class="section photo-band" id="about">
+  <div class="wrap about">
+    <div class="about-head">
+      <img class="about-logo" src="assets/logo-full-clear.png" alt="Medhanya Enterprises logo">
+      <div>
+        <p class="label">About us</p>
+        <h2>Medhanya Enterprises</h2>
       </div>
     </div>
+    <figure>
+      <img src="assets/v6/scientist.jpg" alt="Laboratory work with glassware in natural light">
+      <figcaption>Illustrative photograph.</figcaption>
+    </figure>
+    <div class="about-copy">
+      <p>With pleasure we introduce ourselves, MEDHANYA ENTERPRISES, a trading company in the industry. We are specialized in indenting and trading of quality Bulk Drugs, Chemicals, Excipients, Food Additives &amp; Sweeteners. API's and are poised to achieve excellence on strength of its skilled and motivated and enthusiastic team, concern for safety, health, environment and commitment to do business with ethics.</p>
+      <p>Value creation for our customers is at the core of what we do. We achieve this through partnership with our customers and supporting them in meeting their goals in terms of quality, time, costs &amp; after sales. We have made our presence felt in the highly competitive field of APIs, Food Additives and Sweeteners by offering customers the highest quality, cost-competitive products with a short development time.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><b>Quality</b><span>Supporting your quality goals</span></div>
+      <div class="pillar"><b>Time</b><span>Short development time</span></div>
+      <div class="pillar"><b>Cost</b><span>Cost-competitive products</span></div>
+      <div class="pillar"><b>After sales</b><span>Partnership beyond the order</span></div>
+    </div>
+  </div>
+</section>
 
-    <figure class="flow">
-      <h3>How indenting &amp; trading works</h3>
-      <div class="flow-scroll">
-        <svg viewBox="0 0 720 210" role="img" aria-labelledby="flow-t">
-          <title id="flow-t">Illustration: Medhanya works between manufacturers and buyers in pharmaceutical, food, beverage and nutraceutical industries</title>
-          <defs>
-            <linearGradient id="f-hub" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1652A3"/><stop offset="1" stop-color="#0B2A5B"/></linearGradient>
-            <marker id="f-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#13A6C8"/></marker>
-          </defs>
-          <!-- manufacturers -->
-          <circle cx="150" cy="44" r="7" fill="#D3EEF5"/><circle cx="160" cy="30" r="9" fill="#D3EEF5"/><circle cx="174" cy="18" r="6" fill="#D3EEF5"/>
-          <rect x="142" y="52" width="16" height="44" rx="2" fill="#0B2A5B"/>
-          <path d="M40 150V96l32-22v22l32-22v22l32-22v22h34v54z" fill="#fff" stroke="#0B2A5B" stroke-width="2.5" stroke-linejoin="round"/>
-          <rect x="54" y="112" width="22" height="16" rx="3" fill="#E8F6FA" stroke="#13A6C8" stroke-width="2"/>
-          <rect x="94" y="112" width="22" height="16" rx="3" fill="#E8F6FA" stroke="#13A6C8" stroke-width="2"/>
-          <rect x="134" y="112" width="22" height="16" rx="3" fill="#E8F6FA" stroke="#13A6C8" stroke-width="2"/>
-          <rect x="40" y="146" width="130" height="4" fill="#F08A24"/>
-          <text x="105" y="196" text-anchor="middle" class="fl">Manufacturers</text>
-
-          <path class="flow-line" d="M178 123C232 123 252 105 290 105" marker-end="url(#f-arrow)"/>
-
-          <!-- hub -->
-          <circle cx="360" cy="105" r="70" fill="#E8F6FA"/>
-          <circle cx="360" cy="105" r="56" fill="url(#f-hub)"/>
-          <circle cx="398" cy="66" r="6" fill="#F08A24"/>
-          <text x="360" y="102" text-anchor="middle" font-family="Manrope, sans-serif" font-size="15" font-weight="800" fill="#fff" letter-spacing="1">MEDHANYA</text>
-          <text x="360" y="121" text-anchor="middle" font-family="Manrope, sans-serif" font-size="10.5" font-weight="600" fill="#9FC3E8">Indent · Trade</text>
-          <text x="360" y="196" text-anchor="middle" class="fl">Medhanya Enterprises</text>
-
-          <path class="flow-line" d="M432 105C492 105 500 34 552 34" marker-end="url(#f-arrow)"/>
-          <path class="flow-line" d="M432 105C492 105 506 80 552 80" marker-end="url(#f-arrow)"/>
-          <path class="flow-line" d="M432 105C492 105 506 126 552 126" marker-end="url(#f-arrow)"/>
-          <path class="flow-line" d="M432 105C492 105 500 172 552 172" marker-end="url(#f-arrow)"/>
-
-          <!-- buyers -->
-          <g font-family="'Source Sans 3', sans-serif" font-size="14" font-weight="600" fill="#0F1B2D">
-            <rect x="560" y="18" width="150" height="32" rx="16" fill="#fff" stroke="#DDE5EF" stroke-width="1.5"/><circle cx="578" cy="34" r="5" fill="#13A6C8"/><text x="592" y="39">Pharmaceutical</text>
-            <rect x="560" y="64" width="150" height="32" rx="16" fill="#fff" stroke="#DDE5EF" stroke-width="1.5"/><circle cx="578" cy="80" r="5" fill="#F08A24"/><text x="592" y="85">Food</text>
-            <rect x="560" y="110" width="150" height="32" rx="16" fill="#fff" stroke="#DDE5EF" stroke-width="1.5"/><circle cx="578" cy="126" r="5" fill="#1652A3"/><text x="592" y="131">Beverage</text>
-            <rect x="560" y="156" width="150" height="32" rx="16" fill="#fff" stroke="#DDE5EF" stroke-width="1.5"/><circle cx="578" cy="172" r="5" fill="#0B2A5B"/><text x="592" y="177">Nutraceutical</text>
-          </g>
-        </svg>
-      </div>
-      <figcaption>Illustration of the indenting and trading model.</figcaption>
+<section class="section">
+  <div class="wrap split">
+    <div>
+      <p class="label">Supply</p>
+      <h2>Bulk ingredients, held with care.</h2>
+      <p class="lead">Food, beverage, pharmaceutical and nutraceutical buyers use the same list and the same quote form.</p>
+    </div>
+    <figure class="shot">
+      <img src="assets/v6/bulk.jpg" alt="Bulk dried herbs and botanicals packed in sacks">
+      <figcaption>Illustrative photograph.</figcaption>
     </figure>
   </div>
 </section>
 
-<!-- VISION -->
-<section class="section vision" id="vision">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Vision, Mission &amp; Goal</span>
-      <h2>What guides us</h2>
-    </div>
+<section class="section band" id="vision">
+  <div class="wrap">
+    <p class="label">Vision, mission and goal</p>
+    <h2>What guides us</h2>
     <div class="vmg">
-      <article><div class="label"><i>01</i> Vision</div><p>To have a positive impact on the lives of our customers and our team.</p></article>
-      <article><div class="label"><i>02</i> Mission</div><p>To help every customer have a positive memorable experience.</p></article>
-      <article><div class="label"><i>03</i> Goal</div><p>To be open, honest and fair. Whatever we do, we do it right, and we do it together.</p></article>
+      <article><p class="label">Vision</p><p>To have a positive impact on the lives of our customers and our team.</p></article>
+      <article><p class="label">Mission</p><p>To help every customer have a positive memorable experience.</p></article>
+      <article><p class="label">Goal</p><p>To be open, honest and fair. Whatever we do, we do it right, and we do it together.</p></article>
     </div>
   </div>
 </section>
 
-<!-- DOCUMENTS & QUALITY -->
-<section class="section section-alt" id="documents">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Documents &amp; quality</span>
-      <h2>Request the documents you need</h2>
-      <p>Tick the documents you need in the quote form. We will confirm what is available for that product and grade.</p>
-    </div>
-    <div class="docs-grid">
-      <article class="doc-card">
-        <div class="doc-icon"><svg class="i"><use href="#i-file"/></svg></div>
-        <div class="abbr">COA</div>
-        <h3>Certificate of Analysis</h3>
-        <p>Batch test results showing how the material measures against its specification.</p>
-      </article>
-      <article class="doc-card">
-        <div class="doc-icon"><svg class="i"><use href="#i-shield"/></svg></div>
-        <div class="abbr">MSDS</div>
-        <h3>Material Safety Data Sheet</h3>
-        <p>Handling, storage, transport and safety information for the material.</p>
-      </article>
-      <article class="doc-card">
-        <div class="doc-icon"><svg class="i"><use href="#i-clip"/></svg></div>
-        <div class="abbr">Specs</div>
-        <h3>Product Specifications</h3>
-        <p>Grade and parameter details so you can check the product against your requirement.</p>
-      </article>
-    </div>
-    <div class="commit">
-      <blockquote>“Concern for safety, health, environment and commitment to do business with ethics.”<cite>From our company profile</cite></blockquote>
-      <a class="btn btn-primary" href="#rfq">Request documents</a>
+<section class="section" id="documents">
+  <div class="wrap">
+    <p class="label">Documents</p>
+    <h2>Ask for the papers you need.</h2>
+    <div class="docs">
+      <article class="doc"><p class="label">COA</p><h3>Certificate of Analysis</h3><p>Batch results against the specification.</p></article>
+      <article class="doc"><p class="label">MSDS</p><h3>Safety data</h3><p>Handling, storage and transport information.</p></article>
+      <article class="doc"><p class="label">Specs</p><h3>Product specifications</h3><p>Grade details for your requirement.</p></article>
     </div>
   </div>
 </section>
 
-<!-- CONTACT & RFQ -->
-<section class="section" id="contact">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Contact &amp; quote</span>
-      <h2>Send your requirement</h2>
-      <p>Share the product, grade, quantity and destination. Your email app opens with the inquiry filled in. You can also send it on WhatsApp.</p>
-    </div>
-    <div class="contact-grid">
-      <div>
-        <div class="contact-list">
-          <div class="contact-item"><div class="ci wa"><svg class="i"><use href="#i-chat"/></svg></div><div><small>Mobile / WhatsApp</small><a href="tel:+919818906518">+91-9818906518</a><br><a class="sub" href="https://wa.me/919818906518" target="_blank" rel="noopener">Chat on WhatsApp →</a></div></div>
-          <div class="contact-item"><div class="ci"><svg class="i"><use href="#i-phone"/></svg></div><div><small>Office</small><a href="tel:+917982349877">+91-7982349877</a></div></div>
-          <div class="contact-item"><div class="ci"><svg class="i"><use href="#i-mail"/></svg></div><div><small>Email</small><a href="mailto:medhanya.entp@gmail.com">medhanya.entp@gmail.com</a><br><small style="margin-top:8px">Office email</small><a href="mailto:info@medhanya.com">info@medhanya.com</a></div></div>
-          <div class="contact-item"><div class="ci"><svg class="i"><use href="#i-pin"/></svg></div><div><small>Address</small><address>526, First Floor, Parmanand Colony (West), Delhi 110009</address><a class="sub" href="https://www.google.com/maps/search/?api=1&amp;query=526%2C%20First%20Floor%2C%20Parmanand%20Colony%20(West)%2C%20Delhi%20110009" target="_blank" rel="noopener">Open in Google Maps →</a></div></div>
-          <div class="contact-item"><div class="ci"><svg class="i"><use href="#i-globe"/></svg></div><div><small>Website</small><a href="https://www.medhanya.com" target="_blank" rel="noopener">www.medhanya.com</a></div></div>
-        </div>
-        <ol class="steps">
-          <li><span><b>Pick the product and grade</b>: use a quote button in the product list or type it in.</span></li>
-          <li><span><b>Add quantity and destination</b>: port for imports/exports, or city for domestic supply.</span></li>
-          <li><span><b>Send by email or WhatsApp</b>: our team gets back to you.</span></li>
-        </ol>
+<section class="section photo-band" id="contact">
+  <div class="wrap">
+    <p class="label">Contact</p>
+    <h2>Send your requirement.</h2>
+    <div class="contact">
+      <div class="contact-list">
+        <div class="contact-item"><small>Mobile / WhatsApp</small><a href="tel:+919818906518">+91-9818906518</a></div>
+        <div class="contact-item"><small>Office</small><a href="tel:+917982349877">+91-7982349877</a></div>
+        <div class="contact-item"><small>Email</small><a href="mailto:medhanya.entp@gmail.com">medhanya.entp@gmail.com</a><br><a href="mailto:info@medhanya.com">info@medhanya.com</a></div>
+        <div class="contact-item"><small>Address</small><address>526, First Floor, Parmanand Colony (West), Delhi 110009</address></div>
       </div>
-
-      <form class="form-card" id="rfq" novalidate>
+      <form class="form" id="rfq" novalidate>
         <h3>Request a quote</h3>
-        <p>Fields marked optional can be left blank.</p>
         <div class="fields">
-          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
-          <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization" required></div>
-          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-          <div class="field"><label for="f-phone">Phone <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
-          <div class="field"><label for="f-category">Category</label><select id="f-category" name="category" required></select></div>
-          <div class="field"><label for="f-product">Product</label><input id="f-product" name="product" list="product-options" placeholder="Start typing a product" required><datalist id="product-options"></datalist></div>
-          <div class="field"><label for="f-grade">Grade</label><input id="f-grade" name="grade" list="grade-options" placeholder="e.g. Pharma, Food, Feed" required>
-            <datalist id="grade-options"><option value="Pharma grade"><option value="Food grade"><option value="Feed grade"><option value="Technical grade"></datalist></div>
-          <div class="field"><label for="f-qty">Quantity</label><input id="f-qty" name="quantity" placeholder="e.g. 500 kg or 1 MT" required></div>
-          <div class="field full"><label for="f-port">Destination port</label><input id="f-port" name="port" placeholder="e.g. Nhava Sheva, Mundra, Chennai" required><span class="hint">For domestic supply, enter the delivery city.</span></div>
-          <fieldset class="field full"><legend>Documents needed <span class="opt">(optional)</span></legend>
+          <div class="field"><label for="f-name">Name</label><input id="f-name" required></div>
+          <div class="field"><label for="f-company">Company</label><input id="f-company" required></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" required></div>
+          <div class="field"><label for="f-phone">Phone</label><input id="f-phone" type="tel"></div>
+          <div class="field"><label for="f-category">Category</label><select id="f-category" required></select></div>
+          <div class="field"><label for="f-product">Product</label><input id="f-product" list="product-options" required><datalist id="product-options"></datalist></div>
+          <div class="field"><label for="f-grade">Grade</label><input id="f-grade" required></div>
+          <div class="field"><label for="f-qty">Quantity</label><input id="f-qty" required></div>
+          <div class="field full"><label for="f-port">Destination port or city</label><input id="f-port" required></div>
+          <fieldset class="field full"><legend>Documents</legend>
             <div class="checks">
               <label><input type="checkbox" name="docs" value="COA"> COA</label>
               <label><input type="checkbox" name="docs" value="MSDS"> MSDS</label>
               <label><input type="checkbox" name="docs" value="Specifications"> Specifications</label>
             </div>
           </fieldset>
-          <div class="field full"><label for="f-notes">Notes <span class="opt">(optional)</span></label><textarea id="f-notes" name="notes" placeholder="Packing, delivery timeline, target price, other requirements"></textarea></div>
+          <div class="field full"><label for="f-notes">Notes</label><textarea id="f-notes"></textarea></div>
         </div>
         <div class="form-actions">
-          <button class="btn btn-accent" type="submit"><svg class="i"><use href="#i-mail"/></svg> Send inquiry by email</button>
-          <button class="btn btn-wa" type="button" id="send-wa"><svg class="i"><use href="#i-chat"/></svg> Send on WhatsApp</button>
+          <button class="btn btn-ember" type="submit" id="send-mail">Send by email</button>
+          <button class="btn btn-sage" type="button" id="send-wa">Send on WhatsApp</button>
         </div>
         <div class="form-status" id="form-status" role="status" hidden></div>
       </form>
@@ -761,301 +454,292 @@ fieldset.field{border:0;padding:0;margin:0}
 </section>
 </main>
 
-<footer class="site-footer">
-  <div class="container">
+<footer>
+  <div class="wrap">
     <div class="footer-grid">
-      <div class="f-brand">
-        <b>Medhanya Enterprises</b>
-        <span class="tl">Unified we Succeed</span>
-        <p>Indenting and trading of bulk drugs, chemicals, excipients, food additives, sweeteners and APIs.</p>
+      <div>
+        <img class="footer-logo" src="assets/logo-full-clear.png" alt="Medhanya Enterprises">
+        <p>Unified we Succeed</p>
       </div>
       <div>
-        <h4>Explore</h4>
+        <p class="label">Explore</p>
         <ul>
           <li><a href="#home">Home</a></li>
           <li><a href="#products">Products</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#vision">Vision</a></li>
-          <li><a href="#documents">Documents</a></li>
-          <li><a href="#rfq">Request Quote</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <p class="label">Contact</p>
         <ul>
-          <li><address>526, First Floor, Parmanand Colony (West), Delhi 110009</address></li>
-          <li>Mobile / WhatsApp: <a href="tel:+919818906518">+91-9818906518</a></li>
-          <li>Office: <a href="tel:+917982349877">+91-7982349877</a></li>
+          <li><a href="tel:+919818906518">+91-9818906518</a></li>
           <li><a href="mailto:medhanya.entp@gmail.com">medhanya.entp@gmail.com</a></li>
-          <li><a href="mailto:info@medhanya.com">info@medhanya.com</a></li>
-          <li><a href="https://www.medhanya.com" target="_blank" rel="noopener">www.medhanya.com</a></li>
+          <li><a href="https://www.medhanya.com">www.medhanya.com</a></li>
         </ul>
       </div>
       <div>
-        <h4>Categories</h4>
+        <p class="label">Categories</p>
         <ul id="footer-cats"></ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span id="year"></span> Medhanya Enterprises. All rights reserved.</span>
+      <span>© <span id="year"></span> Medhanya Enterprises</span>
       <span>Delhi, India</span>
     </div>
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/919818906518" target="_blank" rel="noopener" aria-label="Chat with Medhanya Enterprises on WhatsApp">
-  <svg class="i"><use href="#i-chat"/></svg><span>WhatsApp</span>
-</a>
+<a class="wa" href="https://wa.me/919818906518" target="_blank" rel="noopener">WhatsApp</a>
 
+<script src="assets/v6/vendor/three.min.js"></script>
+<script src="assets/v6/vendor/gsap.min.js"></script>
+<script src="assets/v6/vendor/ScrollTrigger.min.js"></script>
 <script>
 (function () {
   "use strict";
 
-  /* ===== OFFICIAL PRODUCT DATA (source: medhanya.com/products) — single list ===== */
   const CATALOG = [
-    { slug: "vitamins", name: "Vitamins", note: "Vitamins, provitamins and related nutritional actives.", products: [
-      "Vitamin A", "Vitamin B1/B2/B3/B5/B6", "Vitamin C series", "Vitamin D2/D3", "Vitamin E Powder/Oil",
-      "Vitamin K2/K3", "Folic Acid Food/Feed", "Nicotinic Acid", "Inositol", "β-Carotene",
-      "Vitamin B12 (Cyanocobalamine)", "D-Biotin (Vitamin H)", "Coenzyme Q10", "Amino Acid"
-    ]},
-    { slug: "sweeteners", name: "Sweeteners", note: "High-intensity and bulk sweeteners, syrups and polyols.", products: [
-      "Sodium Saccharin", "Liquid Glucose", "Maltodextrin", "D-Allulose", "Aspartame", "Dextrose", "Sucralose",
-      "Stevia", "Acesulfame K", "Sodium Cyclamate", "Polydextrose", "Maltitol Crystal", "Isomalt"
-    ]},
-    { slug: "nutritional-supplements", name: "Nutritional Supplements", note: "Carnitines, glucosamine and other supplement actives.", products: [
-      "L-Carnitine", "L-Carnitine L-Tartrate", "L-Carnitine Fumarate", "Acetyl L-Carnitine HCL",
-      "D-Glucosamine Hydrochloride", "β-Nicotinamide Mononucleotide", "Chondroitin Sulfate"
-    ]},
-    { slug: "preservatives", name: "Preservatives", note: "Sorbates, benzoates, propionates, acetates and more.", products: [
-      "Sorbic Acid", "Benzoic Acid", "Sodium/Potassium Benzoate", "Sodium/Calcium Propionate",
-      "Sodium Acetate (Anhydrous/Trihydrate)", "Calcium/Potassium Acetate", "Sodium Diacetate", "Nisin", "Ferrous Gluconate"
-    ]},
-    { slug: "acidulants", name: "Acidulants", note: "Citric, malic, lactic, fumaric, tartaric acids and salts.", products: [
-      "Citric Acid (Anhydrous/Monohydrate)", "Sodium/Calcium/Tri-potassium/Magnesium Citrate", "DL-Malic Acid/L-Malic Acid",
-      "Fumaric Acid", "Lactic Acid/L-Lactic Acid", "Sodium/Calcium/Ferrous Lactate", "L(+)-Tartaric Acid"
-    ]},
-    { slug: "antioxidants", name: "Antioxidants", note: "Erythorbates, parabens and related additives.", products: [
-      "Erythorbic Acid", "Sodium Erythorbate", "Silicon Dioxide", "Methyl Paraben", "Ethyl Paraben",
-      "Propyl Paraben", "Butyl Paraben", "Sodium Methyl/Ethyl/Propyl/Butyl Paraben"
-    ]},
-    { slug: "thickeners", name: "Thickeners", note: "Cellulose derivatives, gums, alginates and binders.", products: [
-      "Hydroxypropyl Methyl Cellulose (HPMC)", "Microcrystalline Cellulose (MCC)", "Hydroxypropyl Cellulose (HPC)",
-      "Sodium Carboxymethylcellulose (CMC-Na)", "Sodium Alginate", "Calcium Alginate", "Xanthan Gum", "Agar",
-      "Gelatin", "PVPK30", "Cross Povidone"
-    ]},
-    { slug: "apis", name: "Active Pharmaceutical Ingredients (API's)", short: "APIs", note: "Active pharmaceutical ingredients for formulators.", products: [
-      "Azithromycin", "Azithromycin Amine", "Erythromycin", "Roxithromycin", "Clarithromycin", "Betamethasone",
-      "Deaxamethasone", "Calcium Gluconate", "Sodium Gluconate", "Dicyanamide (DCDA)", "Sodium Ascorbate",
-      "Paracetamol", "Alpha Lipoic Acid (ALA)", "Metronidazole", "Clavulonate Potassium", "Miglitol",
-      "Pregabalin", "Prednisolon", "Collagen"
-    ]}
+    { slug: "vitamins", name: "Vitamins", short: "Vitamins", photo: "assets/categories/vitamins.jpg", products: ["Vitamin A","Vitamin B1/B2/B3/B5/B6","Vitamin C series","Vitamin D2/D3","Vitamin E Powder/Oil","Vitamin K2/K3","Folic Acid Food/Feed","Nicotinic Acid","Inositol","β-Carotene","Vitamin B12 (Cyanocobalamine)","D-Biotin (Vitamin H)","Coenzyme Q10","Amino Acid"] },
+    { slug: "sweeteners", name: "Sweeteners", short: "Sweeteners", photo: "assets/categories/sweeteners.jpg", products: ["Sodium Saccharin","Liquid Glucose","Maltodextrin","D-Allulose","Aspartame","Dextrose","Sucralose","Stevia","Acesulfame K","Sodium Cyclamate","Polydextrose","Maltitol Crystal","Isomalt"] },
+    { slug: "nutritional-supplements", name: "Nutritional Supplements", short: "Supplements", photo: "assets/v6/supplements.jpg", products: ["L-Carnitine","L-Carnitine L-Tartrate","L-Carnitine Fumarate","Acetyl L-Carnitine HCL","D-Glucosamine Hydrochloride","β-Nicotinamide Mononucleotide","Chondroitin Sulfate"] },
+    { slug: "preservatives", name: "Preservatives", short: "Preservatives", photo: "assets/categories/preservatives.jpg", products: ["Sorbic Acid","Benzoic Acid","Sodium/Potassium Benzoate","Sodium/Calcium Propionate","Sodium Acetate (Anhydrous/Trihydrate)","Calcium/Potassium Acetate","Sodium Diacetate","Nisin","Ferrous Gluconate"] },
+    { slug: "acidulants", name: "Acidulants", short: "Acidulants", photo: "assets/v6/citrus.jpg", products: ["Citric Acid (Anhydrous/Monohydrate)","Sodium/Calcium/Tri-potassium/Magnesium Citrate","DL-Malic Acid/L-Malic Acid","Fumaric Acid","Lactic Acid/L-Lactic Acid","Sodium/Calcium/Ferrous Lactate","L(+)-Tartaric Acid"] },
+    { slug: "antioxidants", name: "Antioxidants", short: "Antioxidants", photo: "assets/categories/antioxidants.jpg", products: ["Erythorbic Acid","Sodium Erythorbate","Silicon Dioxide","Methyl Paraben","Ethyl Paraben","Propyl Paraben","Butyl Paraben","Sodium Methyl/Ethyl/Propyl/Butyl Paraben"] },
+    { slug: "thickeners", name: "Thickeners", short: "Thickeners", photo: "assets/categories/thickeners.jpg", products: ["Hydroxypropyl Methyl Cellulose (HPMC)","Microcrystalline Cellulose (MCC)","Hydroxypropyl Cellulose (HPC)","Sodium Carboxymethylcellulose (CMC-Na)","Sodium Alginate","Calcium Alginate","Xanthan Gum","Agar","Gelatin","PVPK30","Cross Povidone"] },
+    { slug: "apis", name: "Active Pharmaceutical Ingredients (API's)", short: "APIs", photo: "assets/categories/apis.jpg", products: ["Azithromycin","Azithromycin Amine","Erythromycin","Roxithromycin","Clarithromycin","Betamethasone","Deaxamethasone","Calcium Gluconate","Sodium Gluconate","Dicyanamide (DCDA)","Sodium Ascorbate","Paracetamol","Alpha Lipoic Acid (ALA)","Metronidazole","Clavulonate Potassium","Miglitol","Pregabalin","Prednisolon","Collagen"] }
   ];
-  /* ================================================================================ */
-
-  /* Original category illustrations (SVG, 64×64) */
-  const ART = {
-    "vitamins": '<circle cx="51" cy="13" r="3" fill="#13A6C8"/><circle cx="12" cy="52" r="2.5" fill="#F08A24"/><g transform="rotate(-40 32 32)"><rect x="10" y="22" width="44" height="20" rx="10" fill="#fff"/><path d="M32 22H20a10 10 0 0 0 0 20h12z" fill="#F08A24"/><rect x="10" y="22" width="44" height="20" rx="10" fill="none" stroke="#0B2A5B" stroke-width="2.5"/><path d="M32 22v20" stroke="#0B2A5B" stroke-width="2.5"/><path d="M38 27h8" stroke="#13A6C8" stroke-width="2.5" stroke-linecap="round"/></g>',
-    "sweeteners": '<path d="M32 12 48 20 32 28 16 20z" fill="#fff" stroke="#0B2A5B" stroke-width="2.5" stroke-linejoin="round"/><path d="M16 20 32 28v18L16 38z" fill="#E8F6FA" stroke="#0B2A5B" stroke-width="2.5" stroke-linejoin="round"/><path d="M48 20 32 28v18l16-8z" fill="#BFE6F0" stroke="#0B2A5B" stroke-width="2.5" stroke-linejoin="round"/><circle cx="14" cy="52" r="2.5" fill="#F08A24"/><circle cx="22" cy="56" r="2" fill="#13A6C8"/><circle cx="48" cy="52" r="2.5" fill="#13A6C8"/><circle cx="40" cy="56" r="2" fill="#F08A24"/>',
-    "nutritional-supplements": '<rect x="22" y="10" width="20" height="9" rx="2" fill="#0B2A5B"/><rect x="18" y="19" width="28" height="36" rx="6" fill="#fff"/><rect x="18" y="29" width="28" height="16" fill="#E8F6FA"/><path d="M32 32v10M27 37h10" stroke="#F08A24" stroke-width="3" stroke-linecap="round"/><rect x="18" y="19" width="28" height="36" rx="6" fill="none" stroke="#0B2A5B" stroke-width="2.5"/>',
-    "preservatives": '<rect x="15" y="11" width="34" height="9" rx="3" fill="#0B2A5B"/><path d="M18 20h28v28a6 6 0 0 1-6 6H24a6 6 0 0 1-6-6z" fill="#E8F6FA" stroke="#0B2A5B" stroke-width="2.5"/><circle cx="32" cy="37" r="9" fill="#fff" stroke="#13A6C8" stroke-width="2.5"/><path d="M32 32v5l3 2" stroke="#F08A24" stroke-width="2.5" stroke-linecap="round" fill="none"/>',
-    "acidulants": '<circle cx="30" cy="34" r="20" fill="#FFF3E3" stroke="#F08A24" stroke-width="2.5"/><circle cx="30" cy="34" r="14" fill="#fff" stroke="#F5B26B" stroke-width="2"/><path d="M30 20v28M16 34h28M20.1 24.1l19.8 19.8M39.9 24.1 20.1 43.9" stroke="#F5B26B" stroke-width="2"/><path d="M52 8c3 4 5 7 5 9.5a5 5 0 0 1-10 0c0-2.5 2-5.5 5-9.5z" fill="#13A6C8"/>',
-    "antioxidants": '<path d="M32 8 50 15v14c0 12-8 20-18 25-10-5-18-13-18-25V15z" fill="#E8F6FA" stroke="#0B2A5B" stroke-width="2.5" stroke-linejoin="round"/><path d="M32 22l7 4v8l-7 4-7-4v-8z" fill="#fff" stroke="#13A6C8" stroke-width="2.5" stroke-linejoin="round"/><circle cx="32" cy="30" r="2.5" fill="#F08A24"/>',
-    "thickeners": '<path d="M21 12v36a6 6 0 0 0 6 6h10a6 6 0 0 0 6-6V12" fill="#fff"/><path d="M21.5 30c4 3 7-3 11 0s7-3 10.5 0V48a5.5 5.5 0 0 1-5.5 5.5H27a5.5 5.5 0 0 1-5.5-5.5z" fill="#13A6C8"/><path d="M21 12v36a6 6 0 0 0 6 6h10a6 6 0 0 0 6-6V12" fill="none" stroke="#0B2A5B" stroke-width="2.5"/><path d="M17 12h30" stroke="#0B2A5B" stroke-width="2.5" stroke-linecap="round"/><path d="M45 12c4 0 6 2 6 6v10a3 3 0 0 1-6 0" fill="none" stroke="#F08A24" stroke-width="3" stroke-linecap="round"/>',
-    "apis": '<path d="M22 12l10 6v12l-10 6-10-6V18z" fill="#E8F6FA" stroke="#13A6C8" stroke-width="2.5" stroke-linejoin="round"/><path d="M32 18l14-4M32 30l8 6" stroke="#0B2A5B" stroke-width="2.5" stroke-linecap="round"/><circle cx="42" cy="44" r="13" fill="#fff" stroke="#0B2A5B" stroke-width="2.5"/><path d="M33 44h18" stroke="#0B2A5B" stroke-width="2.5" stroke-linecap="round"/><circle cx="50" cy="14" r="4" fill="#F08A24"/>'
-  };
 
   const $ = (s) => document.querySelector(s);
-  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
   const norm = (s) => String(s).toLowerCase().replace(/β/g, " beta ").replace(/[^a-z0-9]+/g, " ").trim();
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const go = (id) => document.getElementById(id).scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
-
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const TOTAL = CATALOG.reduce((n, c) => n + c.products.length, 0);
   const ALL = [];
-  CATALOG.forEach((c) => c.products.forEach((p) => ALL.push({ name: p, cat: c.name, short: c.short || c.name, slug: c.slug, key: norm(p + " " + c.name + " " + (c.short || "")) })));
+  CATALOG.forEach((c) => c.products.forEach((p) => ALL.push({ name: p, cat: c.name, short: c.short, slug: c.slug, key: norm(p + " " + c.name + " " + c.short) })));
 
-  document.querySelectorAll("[data-total]").forEach((el) => (el.textContent = TOTAL));
-  document.querySelectorAll("[data-cat-total]").forEach((el) => (el.textContent = CATALOG.length));
+  document.querySelectorAll("[data-total]").forEach((el) => { el.textContent = TOTAL; });
+  document.querySelectorAll("[data-cat-total]").forEach((el) => { el.textContent = CATALOG.length; });
 
-  /* Category cards */
-  const art = (slug) => `<svg viewBox="0 0 64 64" aria-hidden="true">${ART[slug]}</svg>`;
-  const photo = (slug) => `<img src="assets/categories/${slug}.jpg" alt="" width="800" height="500" loading="lazy" decoding="async">`;
-  const SAMPLES = {
-    "vitamins": ["Vitamin A", "Vitamin D2/D3", "Vitamin C series"],
-    "sweeteners": ["Sucralose", "Stevia", "Maltodextrin"],
-    "nutritional-supplements": ["L-Carnitine", "Chondroitin Sulfate"],
-    "preservatives": ["Sorbic Acid", "Benzoic Acid", "Nisin"],
-    "acidulants": ["Citric Acid", "Fumaric Acid", "Lactic Acid"],
-    "antioxidants": ["Erythorbic Acid", "Methyl Paraben"],
-    "thickeners": ["HPMC", "Xanthan Gum", "Sodium Alginate"],
-    "apis": ["Paracetamol", "Azithromycin", "Metronidazole"]
-  };
   $("#cat-grid").innerHTML = CATALOG.map((c) => `
-    <article class="cat-card" data-c="${c.slug}">
-      <div class="cat-media">${photo(c.slug)}<span class="cat-count">${c.products.length} products</span></div>
-      <div class="cat-body">
-        <div class="cat-ill">${art(c.slug)}</div>
-        <h3>${esc(c.name)}</h3>
-        <p>${esc(c.note)}</p>
-        <ul class="samples">${(SAMPLES[c.slug] || c.products.slice(0, 3)).map((p) => `<li>${esc(p)}</li>`).join("")}</ul>
-        <button type="button" class="cat-link" data-filter="${c.slug}" aria-label="View ${c.products.length} products in ${esc(c.name)}">View products <span class="cat-arrow"><svg class="i"><use href="#i-arrow"/></svg></span></button>
-      </div>
-    </article>`).join("");
+    <button class="cat" type="button" data-filter="${c.slug}">
+      <img src="${c.photo}" alt="">
+      <span class="cat-copy"><small>${c.products.length} products</small><b>${esc(c.short)}</b></span>
+    </button>`).join("");
 
-  /* Footer categories */
-  $("#footer-cats").innerHTML = CATALOG.map((c) => `<li><a href="#catalog" data-filter="${c.slug}">${esc(c.short || c.name)}</a></li>`).join("");
+  $("#footer-cats").innerHTML = CATALOG.map((c) => `<li><a href="#catalog" data-filter="${c.slug}">${esc(c.short)}</a></li>`).join("");
+  $("#chips").innerHTML = `<button type="button" class="chip" data-chip="all" aria-pressed="true">All ${TOTAL}</button>` +
+    CATALOG.map((c) => `<button type="button" class="chip" data-chip="${c.slug}" aria-pressed="false">${esc(c.short)} ${c.products.length}</button>`).join("");
 
-  /* Filter chips */
-  const chips = $("#chips");
-  chips.innerHTML = `<button type="button" class="chip" data-chip="all" aria-pressed="true"><i class="all-ico"><svg class="i"><use href="#i-grid"/></svg></i>All<span>${TOTAL}</span></button>` +
-    CATALOG.map((c) => `<button type="button" class="chip" data-chip="${c.slug}" aria-pressed="false">${photo(c.slug)}${esc(c.short || c.name)}<span>${c.products.length}</span></button>`).join("");
-  const scroller = $(".table-scroll");
-
-  /* Product list */
   const state = { q: "", cat: "all" };
-  const rowsEl = $("#product-rows"), tableWrap = $("#table-wrap"), emptyEl = $("#empty");
-
   function render() {
     const tokens = norm(state.q).split(" ").filter(Boolean);
     const rows = ALL.filter((p) => (state.cat === "all" || p.slug === state.cat) && tokens.every((t) => p.key.includes(t)));
-    rowsEl.innerHTML = rows.map((p, i) => `
-      <tr data-c="${p.slug}">
+    $("#product-rows").innerHTML = rows.map((p, i) => `
+      <tr>
         <td class="col-num">${String(i + 1).padStart(2, "0")}</td>
-        <td class="p-cell"><div class="p-wrap"><span class="p-ico">${art(p.slug)}</span><span class="p-name">${esc(p.name)}</span></div></td>
-        <td class="c-cell"><span class="cat-pill" title="${esc(p.cat)}">${esc(p.short)}</span></td>
-        <td class="col-act"><button type="button" class="btn btn-outline btn-sm" data-quote="${esc(p.name)}" data-cat="${esc(p.cat)}" aria-label="Request quote for ${esc(p.name)}">Request quote <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button></td>
+        <td class="p-name">${esc(p.name)}</td>
+        <td>${esc(p.short)}</td>
+        <td><button type="button" class="btn btn-ghost" data-quote="${esc(p.name)}" data-cat="${esc(p.cat)}">Request quote</button></td>
       </tr>`).join("");
-    scroller.scrollTop = 0;
-    const catLabel = state.cat === "all" ? "all categories" : CATALOG.find((c) => c.slug === state.cat).name;
-    $("#result-count").textContent = `Showing ${rows.length} of ${TOTAL} products · ${catLabel}`;
-    tableWrap.hidden = rows.length === 0;
-    emptyEl.hidden = rows.length !== 0;
+    const label = state.cat === "all" ? "all categories" : CATALOG.find((c) => c.slug === state.cat).name;
+    $("#result-count").textContent = rows.length + " of " + TOTAL + " · " + label;
+    $("#table-wrap").hidden = rows.length === 0;
+    $("#empty").hidden = rows.length !== 0;
     $("#empty-q").textContent = state.q;
-    chips.querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.chip === state.cat)));
+    $("#chips").querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.chip === state.cat)));
     $("#search-clear").hidden = !state.q;
   }
-
-  function setFilter(slug) { state.cat = slug; render(); }
 
   const search = $("#search");
   search.addEventListener("input", () => { state.q = search.value; render(); });
   $("#search-clear").addEventListener("click", () => { search.value = ""; state.q = ""; render(); search.focus(); });
 
-  /* RFQ form */
-  const form = $("#rfq"), catSelect = $("#f-category"), productInput = $("#f-product"), productList = $("#product-options");
-  catSelect.innerHTML = `<option value="">Select a category</option>` +
-    CATALOG.map((c) => `<option value="${esc(c.name)}">${esc(c.name)}</option>`).join("") +
-    `<option value="Multiple / not sure">Multiple / not sure</option>`;
-
-  function fillProductOptions() {
+  const form = $("#rfq");
+  const catSelect = $("#f-category");
+  catSelect.innerHTML = `<option value="">Select a category</option>` + CATALOG.map((c) => `<option value="${esc(c.name)}">${esc(c.name)}</option>`).join("");
+  function fillProducts() {
     const cat = CATALOG.find((c) => c.name === catSelect.value);
-    const list = cat ? cat.products : ALL.map((p) => p.name);
-    productList.innerHTML = list.map((p) => `<option value="${esc(p)}">`).join("");
+    $("#product-options").innerHTML = (cat ? cat.products : ALL.map((p) => p.name)).map((p) => `<option value="${esc(p)}">`).join("");
   }
-  catSelect.addEventListener("change", fillProductOptions);
-  fillProductOptions();
+  catSelect.addEventListener("change", fillProducts);
+  fillProducts();
 
   function prefill(product, category) {
     catSelect.value = category || "";
-    fillProductOptions();
-    productInput.value = product || "";
-    go("rfq");
-    setTimeout(() => $("#f-name").focus({ preventScroll: true }), reduceMotion ? 0 : 600);
+    fillProducts();
+    $("#f-product").value = product || "";
+    $("#rfq").scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
+    setTimeout(() => $("#f-name").focus({ preventScroll: true }), reduce ? 0 : 500);
   }
-
   $("#empty-ask").addEventListener("click", () => prefill(state.q, ""));
+
+  const nav = $("#nav");
+  const menuBtn = $("#menu-btn");
+  function closeMenu() { nav.classList.remove("open"); menuBtn.setAttribute("aria-expanded", "false"); }
+  menuBtn.addEventListener("click", () => {
+    const open = !nav.classList.contains("open");
+    nav.classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+  });
+  nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
 
   document.addEventListener("click", (e) => {
     const f = e.target.closest("[data-filter]");
     if (f) {
       e.preventDefault();
-      search.value = ""; state.q = "";
-      setFilter(f.dataset.filter); closeMenu();
-      const active = chips.querySelector('[aria-pressed="true"]');
-      if (active && chips.scrollWidth > chips.clientWidth) chips.scrollLeft = active.offsetLeft - chips.offsetLeft - 16;
-      go("catalog"); return;
+      search.value = ""; state.q = ""; state.cat = f.dataset.filter; render(); closeMenu();
+      $("#catalog").scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
+      return;
     }
     const ch = e.target.closest("[data-chip]");
-    if (ch) { setFilter(ch.dataset.chip); return; }
+    if (ch) { state.cat = ch.dataset.chip; render(); return; }
     const q = e.target.closest("[data-quote]");
-    if (q) { prefill(q.dataset.quote, q.dataset.cat); }
+    if (q) prefill(q.dataset.quote, q.dataset.cat);
   });
 
   function buildMessage() {
     const v = (id) => $(id).value.trim();
     const docs = [...form.querySelectorAll('input[name="docs"]:checked')].map((i) => i.value).join(", ");
-    return [
-      "Request for Quotation – via medhanya.com",
-      "",
-      "Name: " + v("#f-name"),
-      "Company: " + v("#f-company"),
-      "Email: " + v("#f-email"),
-      "Phone: " + (v("#f-phone") || "-"),
-      "",
-      "Category: " + v("#f-category"),
-      "Product: " + v("#f-product"),
-      "Grade: " + v("#f-grade"),
-      "Quantity: " + v("#f-qty"),
-      "Destination port / city: " + v("#f-port"),
-      "Documents needed: " + (docs || "-"),
-      "",
-      "Notes: " + (v("#f-notes") || "-")
-    ].join("\n");
+    return ["Request for Quotation – via medhanya.com","","Name: "+v("#f-name"),"Company: "+v("#f-company"),"Email: "+v("#f-email"),"Phone: "+(v("#f-phone")||"-"),"","Category: "+v("#f-category"),"Product: "+v("#f-product"),"Grade: "+v("#f-grade"),"Quantity: "+v("#f-qty"),"Destination: "+v("#f-port"),"Documents: "+(docs||"-"),"","Notes: "+(v("#f-notes")||"-")].join("\n");
   }
-
-  const status = $("#form-status");
-  function showStatus(msg) { status.textContent = msg; status.hidden = false; }
-
+  function showStatus(msg) { const el = $("#form-status"); el.textContent = msg; el.hidden = false; }
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     if (!form.reportValidity()) return;
-    const subject = `RFQ: ${$("#f-product").value.trim()} – ${$("#f-company").value.trim()}`;
-    window.location.href = "mailto:medhanya.entp@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(buildMessage());
-    showStatus("Your email app should open with the inquiry filled in. If nothing opens, email medhanya.entp@gmail.com or use the WhatsApp button.");
+    const btn = $("#send-mail");
+    btn.classList.add("is-ok");
+    btn.textContent = "Opening email";
+    window.location.href = "mailto:medhanya.entp@gmail.com?subject=" + encodeURIComponent("RFQ: " + $("#f-product").value.trim()) + "&body=" + encodeURIComponent(buildMessage());
+    showStatus("Your email app should open with the inquiry filled in.");
   });
-
   $("#send-wa").addEventListener("click", () => {
     if (!form.reportValidity()) return;
+    $("#send-wa").classList.add("is-ok");
     window.open("https://wa.me/919818906518?text=" + encodeURIComponent(buildMessage()), "_blank", "noopener");
-    showStatus("WhatsApp opened in a new tab with your inquiry filled in.");
+    showStatus("WhatsApp opened with your inquiry.");
   });
 
-  /* Mobile menu */
-  const nav = $("#main-nav"), toggle = $(".menu-toggle");
-  function closeMenu() {
-    nav.classList.remove("open");
-    toggle.setAttribute("aria-expanded", "false");
-    toggle.setAttribute("aria-label", "Open menu");
-    toggle.querySelector("use").setAttribute("href", "#i-menu");
-  }
-  toggle.addEventListener("click", () => {
-    const open = !nav.classList.contains("open");
-    nav.classList.toggle("open", open);
-    toggle.setAttribute("aria-expanded", String(open));
-    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-    toggle.querySelector("use").setAttribute("href", open ? "#i-close" : "#i-menu");
+  document.querySelectorAll(".btn").forEach((btn) => {
+    btn.addEventListener("pointerdown", () => btn.classList.add("is-press"));
+    btn.addEventListener("pointerup", () => btn.classList.remove("is-press"));
+    btn.addEventListener("pointerleave", () => btn.classList.remove("is-press"));
   });
-  nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeMenu(); });
-  window.addEventListener("resize", () => { if (window.innerWidth > 960) closeMenu(); });
-
-  /* Active nav link */
-  const links = [...nav.querySelectorAll('a[href^="#"]')];
-  const byId = new Map(links.map((a) => [a.getAttribute("href").slice(1), a]));
-  if ("IntersectionObserver" in window) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((en) => {
-        if (!en.isIntersecting) return;
-        links.forEach((l) => l.classList.remove("active"));
-        const a = byId.get(en.target.id);
-        if (a && !a.parentElement.classList.contains("nav-cta")) a.classList.add("active");
-      });
-    }, { rootMargin: "-45% 0px -50% 0px" });
-    ["home", "products", "about", "vision", "contact"].forEach((id) => { const s = document.getElementById(id); if (s) io.observe(s); });
-  }
 
   $("#year").textContent = new Date().getFullYear();
   render();
+
+  const header = $("#header");
+  function setHeader(day) {
+    header.classList.toggle("is-day", day);
+    header.classList.toggle("is-night", !day);
+  }
+
+  const hero = $(".hero");
+  const burnEl = $("#hero-burn");
+  const nightEl = $("#hero-night");
+  let heroRevealed = false;
+  function revealHero() {
+    if (heroRevealed) return;
+    heroRevealed = true;
+    hero.classList.add("is-revealed");
+    burnEl.style.opacity = "0";
+    nightEl.style.opacity = "0";
+    setHeader(true);
+  }
+
+  if (!reduce && window.gsap) {
+    const burn = { hole: 36 };
+    burnEl.style.setProperty("--hole", "36%");
+    gsap.to(burn, {
+      hole: 140,
+      duration: 2.6,
+      delay: 0.4,
+      ease: "power1.inOut",
+      onUpdate: () => { burnEl.style.setProperty("--hole", burn.hole + "%"); },
+      onComplete: revealHero
+    });
+    gsap.to(nightEl, { opacity: 0, duration: 2.2, delay: 0.7, ease: "power1.inOut" });
+  } else {
+    revealHero();
+  }
+
+  if (!reduce && window.gsap && window.ScrollTrigger) {
+    gsap.registerPlugin(ScrollTrigger);
+    ScrollTrigger.create({
+      trigger: "#intro",
+      start: "top 70%",
+      onEnter: () => setHeader(true),
+      onLeaveBack: () => setHeader(heroRevealed)
+    });
+  }
+
+  const canvas = $("#glass");
+  const fallback = $("#glass-fallback");
+  if (!window.THREE || reduce) {
+    canvas.hidden = true;
+    fallback.hidden = false;
+  } else {
+    try {
+      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 40);
+      camera.position.z = 6.2;
+      const pmrem = new THREE.PMREMGenerator(renderer);
+      const env = new THREE.Scene();
+      env.add(new THREE.HemisphereLight(0xfff6e8, 0x7b9575, 1.2));
+      const shell = new THREE.Mesh(new THREE.SphereGeometry(8, 24, 16), new THREE.MeshBasicMaterial({ color: 0xe5e0c6, side: THREE.BackSide }));
+      env.add(shell);
+      scene.environment = pmrem.fromScene(env, 0.04).texture;
+
+      const group = new THREE.Group();
+      scene.add(group);
+      const loader = new THREE.TextureLoader();
+      loader.load("assets/v6/citrus.jpg", (tex) => {
+        tex.colorSpace = THREE.SRGBColorSpace;
+        const photo = new THREE.Mesh(
+          new THREE.PlaneGeometry(2.35, 3.2),
+          new THREE.MeshPhysicalMaterial({ map: tex, roughness: 0.35, metalness: 0, clearcoat: 1, clearcoatRoughness: 0.08 })
+        );
+        group.add(photo);
+      });
+      const sheen = new THREE.Mesh(
+        new THREE.PlaneGeometry(2.35, 3.2),
+        new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.12, roughness: 0, metalness: 0, clearcoat: 1 })
+      );
+      sheen.position.z = 0.02;
+      group.add(sheen);
+      scene.add(new THREE.DirectionalLight(0xffffff, 1.1));
+
+      const pointer = { x: 0, y: 0 };
+      window.addEventListener("pointermove", (e) => {
+        pointer.x = (e.clientX / window.innerWidth) * 2 - 1;
+        pointer.y = (e.clientY / window.innerHeight) * 2 - 1;
+      });
+
+      function resize() {
+        const w = canvas.clientWidth || 480;
+        const h = canvas.clientHeight || 520;
+        renderer.setSize(w, h, false);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+      }
+      resize();
+      window.addEventListener("resize", resize);
+
+      function tick() {
+        group.rotation.y += ((pointer.x * 0.35) - group.rotation.y) * 0.06;
+        group.rotation.x += ((-pointer.y * 0.22) - group.rotation.x) * 0.06;
+        renderer.render(scene, camera);
+        requestAnimationFrame(tick);
+      }
+      tick();
+    } catch (err) {
+      canvas.hidden = true;
+      fallback.hidden = false;
+    }
+  }
 })();
 </script>
 </body>
